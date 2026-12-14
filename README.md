@@ -18,7 +18,15 @@ A Cursor-native knowledge base for staying current on **agentic commerce**. Past
 | `sources/` | Dated markdown intakes (one file per paste or digest) |
 | `index/corpus.json` | Searchable metadata, summaries, and signals |
 | `briefs/latest.md` | Rolling synthesis of the state of agentic commerce |
+| `briefs/agent-surface-taxonomy.md` | **Type A** on-site store chat vs **Type B** off-site personal agents |
+| `briefs/competing-protocols.md` | Protocol / rail map |
 | `.cursor/rules/agentic-tracker.mdc` | Always-on ingest + query behavior |
+
+### Surface distinction (critical)
+
+- **Type A — Merchant on-site assistant:** shopper already on your site; your chat agent (e.g. AgentCore) browses *your* catalog and checks out in-chat.
+- **Type B — Off-site personal/platform agent:** ChatGPT / Muse / etc. acting across merchants (Wallet, UCP, Klarna APP, bot auth…).
+- Do not treat Type A products as Type B readiness.
 
 ## Source frontmatter
 

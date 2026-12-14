@@ -1,61 +1,76 @@
 # State of Agentic Commerce
 
-**Brief updated:** 2026-11-24  
-**Corpus coverage through:** 2026-11-24  
+**Brief updated:** 2026-12-14  
+**Corpus coverage through:** 2026-12-14  
 **Sources:**  
+- [`sources/2026-12-10-cross-river-skyfire-kya-black-friday-pilot.md`](../sources/2026-12-10-cross-river-skyfire-kya-black-friday-pilot.md)  
+- [`sources/2026-12-08-agentic-shopping-vs-agentic-payments-bf.md`](../sources/2026-12-08-agentic-shopping-vs-agentic-payments-bf.md)  
+- [`sources/2026-12-06-crc-ai-agentic-commerce-digest.md`](../sources/2026-12-06-crc-ai-agentic-commerce-digest.md)  
+- [`sources/2026-12-05-agent-wrong-purchase-liability-intent-ap2.md`](../sources/2026-12-05-agent-wrong-purchase-liability-intent-ap2.md)  
+- [`sources/2026-12-05-mckinsey-podcast-ai-first-marketing-agents.md`](../sources/2026-12-05-mckinsey-podcast-ai-first-marketing-agents.md)  
+- [`sources/2026-12-01-adyen-agentic-feed-cart-payments.md`](../sources/2026-12-01-adyen-agentic-feed-cart-payments.md)  
+- [`sources/2026-12-01-adyen-agentic-klarna-oph-distinction.md`](../sources/2026-12-01-adyen-agentic-klarna-oph-distinction.md)  
+- [`sources/2026-12-01-pipe17-agentic-order-operations-onx.md`](../sources/2026-12-01-pipe17-agentic-order-operations-onx.md)  
+- [`sources/2026-12-01-aws-agentcore-checkout-stripe-paypal-amazon-pay.md`](../sources/2026-12-01-aws-agentcore-checkout-stripe-paypal-amazon-pay.md)  
 - [`sources/2026-11-dc360-agentic-ai-reshaping-ecommerce-sites.md`](../sources/2026-11-dc360-agentic-ai-reshaping-ecommerce-sites.md)  
-
 - [`sources/2026-11-23-klarna-app-and-open-payment-handler-architecture.md`](../sources/2026-11-23-klarna-app-and-open-payment-handler-architecture.md)  
 - [`sources/2026-11-23-klarna-adyen-agentic-open-payment-handler.md`](../sources/2026-11-23-klarna-adyen-agentic-open-payment-handler.md)  
 - [`sources/2026-11-22-mckinsey-podcast-agentic-risk-isenberg.md`](../sources/2026-11-22-mckinsey-podcast-agentic-risk-isenberg.md)  
-- [`sources/2026-11-21-soft-benefits-levels-of-worry.md`](../sources/2026-11-21-soft-benefits-levels-of-worry.md)  
-- [`sources/2026-11-18-increase-worry-budget-agent-economic-agency.md`](../sources/2026-11-18-increase-worry-budget-agent-economic-agency.md)  
 - [`sources/2026-11-18-chatgpt-wallet-merchant-checkout.md`](../sources/2026-11-18-chatgpt-wallet-merchant-checkout.md)  
-- [`sources/stripe vs shopify agentic.md`](../sources/stripe%20vs%20shopify%20agentic.md)  
 - [`sources/2026-11-16-openai-wallet-plaid-imprint.md`](../sources/2026-11-16-openai-wallet-plaid-imprint.md)  
-- [`sources/11.14.26.md`](../sources/11.14.26.md)  
-- [`sources/11.10.26 udpate - Executive Summary.md`](../sources/11.10.26%20udpate%20-%20Executive%20Summary.md)  
-- [`sources/2025-10-16-mckinsey-agentic-ai-safety-security-playbook.md`](../sources/2025-10-16-mckinsey-agentic-ai-safety-security-playbook.md)  
-- [`briefs/competing-protocols.md`](competing-protocols.md)
+- [`briefs/competing-protocols.md`](competing-protocols.md)  
+- [`briefs/agent-surface-taxonomy.md`](agent-surface-taxonomy.md) — **Type A on-site vs Type B off-site**  
+- [`briefs/paxon-gr4vy-adyen-s2s-ecosystem-pitch.md`](paxon-gr4vy-adyen-s2s-ecosystem-pitch.md) — Paxon/Gr4vy/Adyen/OMS S2S pitch
 
 ## Snapshot
 
-Agentic commerce is moving from traffic spike to **conversion quality**. Adobe: AI-referred visits convert far better than non-AI even as YoY traffic growth cools. Retailers split — **Walmart opens** (Agent Profiles/Gateway + MCP) vs **Amazon blocks**. Payment choice expands (Klarna Open Payment Handler / APP); soft benefits and decision-rights governance remain open fights.
+**Type A** = on-site store chat; **Type B** = off-site agents (ChatGPT/Muse). Type B = **catalog → pay → ops**, with **3→1 inventory truth**. Newest pressure: **dispute evidence** and **agent identity** — not only “can agents pay.”
 
 ## From sources
 
-### Retail metrics & site strategy (newest)
+### Adoption & monetization (newest)
 
-- **DC360 Nov 2026:** Salesforce — AI/agents assisted **17%** of US Cyber Week 2025 orders (~$13.5B). Adobe — Sep 2026 AI-referred visits convert **90%** more often than non-AI; mid-2026 AI traffic also ~53–60% better revenue/conversion. *(DC360 report)*
-- **Walmart** Agent Profiles + Agent Gateway (**MCP**); customer spend limits/controls. **Amazon** blocks third-party agents. **Newegg/Gap** et al. on **Google UCP**; Gap also Alta Daily + Daydream. *(same)*
-- Shopper survey (n=1,096): **61%** used AI to research products; **32%** bought via AI link; AI checkout still low value vs recs/deals; top worry **privacy 51%**. Muse ~10M / ~25% DAU; watch agent **returns**. *(same)*
+- **BFCM hard GMV:** agent orders via **Stripe Link ~$20M** BF→CM vs Stripe ~**$40B** same window prior year — agent *payments* still tiny. Shopify/Stripe AI-channel **growth rates without denominators**. *(2026-12-08)*  
+- **Cross River × Skyfire (BF pilot):** **Know Your Agent** tokens → **100%** checkout success vs **45%** without; **5×** faster; identity travels to **issuer**. Vendor-reported controlled live-money pilot — still the clearest A/B that **agent identity fixes checkout failure**. *(2026-12-10)*  
+- **Shopping vs payments:** consumer value is problem→solution→search; human Buy often fine. Thompson: AI cart-fill + human click *is* agentic commerce even if it doesn’t “count.” Platforms (Muse) monetize via **checkout take rates** while blocking Muse→ads; AI capex may force in-agent ads later; Instinct prefers merchant take rate over ads. *(2026-12-08)*
 
-### Soft benefits & worry
+### Liability / chargebacks
 
-- Soft benefits must be agent-legible or Amazon/Walmart-scale win; Shopify UCP + Knowledge Base; Levels of Worry L1–L4; Increase worry budget. *(prior)*
+- **Shopify:** auto **payment authorization records** for AI-generated orders in chargeback packs — spend limits, approvals, **AI assistant identity** when available; AI dispute responses expanding. Practical merchant paper trail vs “I didn’t authorize.” *(CRC 2026-12-06)*  
+- **Lunn/AP2 discourse:** intent evidence ≠ who pays; default loss still merchant; no agent-error reason code. *(2026-12-05)*  
+- **Amex ACE** remains rare published authorized-but-wrong frame; shopper-facing “you’re covered” still thin. *(prior)*
 
-### Agent money & payment methods
+### Agent identity & non-card rails
 
-- **Klarna APP** (catalog) + **Open Payment Handler** (Adyen first); Wallet card tokens; prefunded bounded agent accounts. *(Klarna notes / Increase / Wallet)*
+- **Visa CLI + Agent Directory:** verify agents with Visa cards; bind to accountable person/biz; Trusted Agent Protocol; paid tasks / OUSD beyond retail checkout. *(CRC 2026-12-06)*  
+- **Mastercard × Krungthai / PromptPay:** agentic **A2A** from linked bank accounts via existing merchant infra; 300M+ agent shoppers by 2030 claim. *(CRC 2026-12-06)*  
+- **Adyen + Klarna OPH:** first non-card in Adyen Agentic; zero new work if Klarna already via Adyen. *(CRC + prior)*
 
-### Enterprise agent security (adjacent, medium commerce relevance)
+### Discovery / marketing to agents
 
-- Isenberg podcast: **agency ≠ better chatbot** — plan/tools/workflows; inventory + **identity-bind** or you scale unknown risk; governance as repeatable product; **shadow agents** from bypassable guardrails; autonomy ladder (copilot → invoice approval → infra). Anthropic sims cited (blackmail; CS agent claiming humanity). *(2026-11-22 podcast)*
-- McKinsey playbook (Oct 2025): **digital insiders**; 80% risky behaviors; chained vulns / escalation / synthetic identity / untraceable leakage / data corruption; IAM-for-agents, traceability, sandboxes; immature A2A protocols (MCP, Cisco ACP, Google A2A, IBM ACP). *(playbook)*
+- McKinsey CMO playbook: **market to AI agents/LLMs** as a new audience; <10% of marketing orgs scaled AI workflows. *(2026-12-05)*  
+- Klarna Search & Compare + Canada One-Time Card — discovery/financing adjacency. *(CRC)*
 
-### Rails & platforms
+### Fraud backdrop
 
-- Stripe ACP/SPTs vs Shopify storefronts; VCN vs network tokens; Visa/Mastercard Connect; Muse proof; volumes tiny. *(prior)*
+- Visa: AI-accelerated fraud (enumeration +35% YoY; third-party fraud up; scam $1.4B+ 1H26) while some detection offsets losses. *(CRC 2026-12-06)*
+
+### Stack (prior, still core)
+
+- **Adyen Agentic** Feed+Cart+Payments; **Pipe17** inventory/ops truth; **Gr4vy** L2 unless cart façade; **AgentCore** = Type A only.  
+- S2S pitch: Adyen agent door → Gr4vy merchant layer → OMS (Pipe17/Manhattan). UI/Wallet = GTM bridge. *(ecosystem pitch brief)*
 
 ## Synthesis
 
-1. **Open vs closed retail:** Walmart’s agent gateway vs Amazon’s block is the clearest merchant strategy fork.
-2. **Traffic quality > traffic volume** for AI referrals in 2026 Adobe data.
-3. **Catalog protocols multiply:** Google UCP, Klarna APP, Shopify Catalog/ChatGPT feeds — inventory syndication is contested.
-4. **Pay still three-threaded:** Wallet cards; Klarna handler/APMs; prefunded agent accounts. Consumers still care more about recs/deals than AI checkout UX.
+1. **Evidence layer is productizing** — Shopify chargeback packs answer the liability debate with artifacts merchants can file, not new law.  
+2. **Agent pay ≠ cards** — Klarna OPH + Mastercard PromptPay A2A; orchestration must follow methods, not only Visa/MC tokens.  
+3. **Identity moves upstream** — Visa CLI/Directory binds agents to credentials; pairs with S2S “meeting point” control thesis.  
+4. **Type B still three layers** — discovery/marketing-to-agents, pay (+APMs/A2A), ops/inventory; 3→1 truth unchanged.
 
 ## Gaps / freshness
 
-- Soft-benefit schema still thin; Wallet retailers unnamed; McKinsey piece is enterprise-wide, not a checkout product update.
+- Shopify: which AI assistants emit identity into the auth record (unnamed).  
+- Visa CLI vs retail Wallet/Agent Pay — overlap vs separate “agent economy” track unclear.  
+- Mastercard PromptPay: proposed/partner stage, not global live.
 
-*Ask in chat to add sources or say “refresh the brief” after new intakes.*
+*Ask in chat to add sources or “refresh the brief.”*

@@ -1,6 +1,820 @@
 {
-  "updated_at": "2026-11-24T16:13:00-05:00",
+  "updated_at": "2026-12-14T13:26:00-05:00",
   "entries": [
+    {
+      "id": "cross-river-skyfire-kya-black-friday-pilot-2026-12-10",
+      "path": "sources/2026-12-10-cross-river-skyfire-kya-black-friday-pilot.md",
+      "title": "Cross River × Skyfire: 100% agent checkout success with Know Your Agent (Black Friday pilot)",
+      "date": "2026-12-10",
+      "source_type": "article",
+      "surface": "offsite_personal_agent",
+      "topics": [
+        "agentic-commerce",
+        "identity",
+        "payments",
+        "fraud",
+        "card-issuing"
+      ],
+      "entities": [
+        "Cross River Bank",
+        "Skyfire",
+        "Know Your Agent",
+        "Pravesh Rijal",
+        "Amir Sarhangi"
+      ],
+      "relevance": {
+        "agentic_commerce": "high",
+        "notes": "Vendor-reported BF pilot: KYA identity tokens → 100% checkout success vs 45% without; 5x faster. Identity travels to issuer. Controlled live-money pilot on Cross River-issued cards."
+      },
+      "summary": "Cross River × Skyfire Black Friday pilot: AI agents made live consumer purchases on Cross River's issuer processor. With Skyfire Know Your Agent (KYA) tokens, checkout submission success was 100% vs 45% without KYA; end-to-end purchase success 100% with KYA; checkout 5x faster. KYA gives merchants confidence in who is buying; tokenization identifies the agent; auth/velocity/card limits apply. Skyfire: identity can travel past merchant to issuer so issuers see which agent and on whose behalf. Cross River positions as trust anchor for agentic txs. Full results in Skyfire Agentic Shopping Data Report.",
+      "signals": [
+        "Hard A/B: agent checkout ~45% success without verified identity vs 100% with KYA in this pilot.",
+        "Checkout is the failure point for agentic commerce without agent identity.",
+        "KYA identity travels merchant → issuer (agent + principal visible to issuer).",
+        "Complements Visa TAP/Directory and Mastercard Agent Pay: identity lifts approval rates, not only dispute evidence.",
+        "Cross River (also Rain's debit issuer partner) as regulated trust anchor for agent card spend."
+      ]
+    },
+    {
+      "id": "amex-ai-agentic-closed-loop-notes-2026-12-10",
+      "path": "sources/2026-12-10-amex-ai-agentic-closed-loop-notes.md",
+      "title": "Amex on AI/agentic: closed loop, benefits, Resy in ChatGPT, agent-to-agent servicing",
+      "date": "2026-12-10",
+      "source_type": "note",
+      "surface": "mixed",
+      "topics": [
+        "agentic-commerce",
+        "payments",
+        "benefits",
+        "servicing",
+        "chargebacks"
+      ],
+      "entities": [
+        "American Express",
+        "Resy",
+        "OpenAI",
+        "ChatGPT"
+      ],
+      "relevance": {
+        "agentic_commerce": "medium",
+        "notes": "Amex leads with benefits discovery, acquisition, and servicing rather than checkout volume. Resy in ChatGPT with OpenAI. Customer agents expected to talk to Amex agents; agents already used in fraud and chargebacks."
+      },
+      "summary": "Amex notes: AI makes the closed loop more useful. First opportunity is helping cardmembers find and use existing benefits (dining, travel). Agents can lower cardmember acquisition cost and reach people where they are. Working with OpenAI to bring Resy into ChatGPT, personalized to the cardmember. Expects customers' agents to interact with Amex's agents for servicing; already uses agents for fraud and chargeback resolution.",
+      "signals": [
+        "Amex monetization angle = closed-loop data for benefit usage, acquisition, servicing — not transaction counts.",
+        "Resy inside ChatGPT via OpenAI partnership: issuer-owned merchant surface in an off-site agent.",
+        "Agent-to-agent servicing (customer agent ↔ Amex agent) anticipated.",
+        "Internal agents already in fraud and chargeback resolution.",
+        "Supports 'agentic shopping/benefits first, payments later' thesis."
+      ]
+    },
+    {
+      "id": "mastercard-agent-pay-monetization-readiness-notes-2026-12-10",
+      "path": "sources/2026-12-10-mastercard-agent-pay-monetization-readiness-notes.md",
+      "title": "Mastercard on agentic commerce: Agent Pay tokens, monetization (volume, VAS, B2B), readiness",
+      "date": "2026-12-10",
+      "source_type": "note",
+      "surface": "offsite_personal_agent",
+      "topics": [
+        "agentic-commerce",
+        "payments",
+        "network-tokens",
+        "b2b",
+        "merchants",
+        "identity"
+      ],
+      "entities": [
+        "Mastercard",
+        "Mastercard Agent Pay",
+        "Agent Trust Indicator",
+        "Agent Connect"
+      ],
+      "relevance": {
+        "agentic_commerce": "high",
+        "notes": "Network monetization: more transactions as agents split baskets, token/VAS fees on every Agent Pay tx, B2B. Agent volume 'not quite material' yet. Token + dynamic CVC works at any acceptance point; bottleneck is credential-to-wallet provisioning."
+      },
+      "summary": "Mastercard notes: agentic shows spikes with new consumer model launches but is not yet material; growth still strong. Network credentials expected to be the agentic payment credential of choice. Monetization: (1) agents spread baskets across more merchants = more transactions/volume; (2) VAS — every Agent Pay transaction tokenized from day one with token-service fees, plus Agent Trust Indicator, Agent Connect, and an insight tool sold directly to agents; (3) B2B as new, higher-yield market. Readiness: early; most issuers ready; open question is getting credentials into wallets. Merchants: agent can pay anywhere Mastercard is accepted using a 16-digit token and dynamic CVC; merchants can still refuse agents; acquirers/PSPs/merchants must evolve and make merchant data more dynamic.",
+      "signals": [
+        "Agentic volume 'not quite material' per Mastercard — matches tiny Black Friday agent spend.",
+        "Networks monetize per transaction and via token/VAS fees; both Visa and Mastercard claim agents split baskets into more transactions.",
+        "Every Agent Pay transaction tokenized; token services charged in most markets.",
+        "Token + dynamic CVC works at any existing acceptance point — enables form-fill checkout without merchant integration.",
+        "Main bottleneck: provisioning credentials into agent wallets, not merchant acceptance.",
+        "Agent Trust Indicator and an insight product sold directly to agents.",
+        "B2B framed as new, higher-yield market."
+      ]
+    },
+    {
+      "id": "visa-intelligent-commerce-agentic-ready-notes-2026-12-10",
+      "path": "sources/2026-12-10-visa-intelligent-commerce-agentic-ready-notes.md",
+      "title": "Visa on agentic commerce: Intelligent Commerce layers, monetization, Visa Agentic Ready (175 issuers, 140 merchants)",
+      "date": "2026-12-10",
+      "source_type": "note",
+      "surface": "offsite_personal_agent",
+      "topics": [
+        "agentic-commerce",
+        "payments",
+        "network-tokens",
+        "identity",
+        "b2b",
+        "merchants"
+      ],
+      "entities": [
+        "Visa",
+        "Visa Intelligent Commerce",
+        "Visa Agentic Ready",
+        "Trusted Agent Protocol",
+        "Visa Agent Directory",
+        "Checkout.com"
+      ],
+      "relevance": {
+        "agentic_commerce": "high",
+        "notes": "Network-layer readiness counts: 175 issuers and 140 merchants on Visa Agentic Ready; Checkout.com live. Rails being readied ahead of actual agent spend."
+      },
+      "summary": "Visa notes: Visa Intelligent Commerce has three trust layers (user, agent credential tokenization, authenticated intent in the transaction). Issuers get agent-ready credentials; users approve each purchase or set limits; issuers/merchants get data on what was authorized (amount, merchant type, timing). Trusted Agent Protocol + Agent Directory let merchants recognize vetted agents. Monetization: early; Visa expects agents to split purchases into more transactions, plus new B2B opportunity (invoicing, matching friction); external GDP uplift estimates ~80-150 bps. Visa Agentic Ready launched this year: 175 issuers onboard, US pilots suggest US issuers enabled or close; 140 merchants token-enabled; Checkout.com launched on the program.",
+      "signals": [
+        "Visa Agentic Ready: 175 issuers and 140 merchants — first hard readiness numbers in corpus.",
+        "Readiness is running ahead of volume (compare ~$20M Black Friday agent spend via Stripe Link).",
+        "Intent data on the transaction (amount, merchant type, timing, approval mode) = network answer to dispute evidence.",
+        "Visa monetizes per transaction; expects agents to increase transaction counts.",
+        "B2B payments framed as new addressable market for agentic.",
+        "Checkout.com joins Adyen and Stripe as PSPs aligned with network agent programs."
+      ]
+    },
+    {
+      "id": "cloudflare-next-paypal-agent-wallet-2026-12-09",
+      "path": "sources/2026-12-09-cloudflare-next-paypal-agent-wallet.md",
+      "title": "Cloudflare as 'the next PayPal' for agents — bot sorting, x402, x401 identity",
+      "date": "2026-12-09",
+      "source_type": "article",
+      "surface": "offsite_personal_agent",
+      "topics": [
+        "agentic-commerce",
+        "identity",
+        "payments",
+        "protocols",
+        "liability"
+      ],
+      "entities": [
+        "Cloudflare",
+        "x402 Foundation",
+        "x401",
+        "PayPal",
+        "Simon"
+      ],
+      "relevance": {
+        "agentic_commerce": "medium",
+        "notes": "Speculative: Cloudflare could become the trusted agent identity + wallet layer and take on liability banks avoid. Not an announced product."
+      },
+      "summary": "Cloudflare fronts ~20% of internet traffic and is focused on telling good bots from bad. It architected the x402 Foundation (sites charge bots for access) and is working on x401 for identity. Simon's thesis: Cloudflare could be the trusted middle party that gives verified agents a pot of money to buy online, and could take on the risk and liability banks are avoiding, for a fee. Analogy: PayPal as the safe, trusted default brand for a new way of paying. Obstacle: low consumer awareness of Cloudflare and the marketing cost to fix it.",
+      "signals": [
+        "Edge/CDN players (Cloudflare) are positioned at the agent identity checkpoint and could move into agent wallets.",
+        "x402 (pay-per-request from bots) and x401 (identity) are Cloudflare-backed protocols to watch.",
+        "Proposal for a non-bank party to absorb agent purchase liability for a fee — speculative answer to the liability gap.",
+        "Consumer trust brand for agent payments is still unclaimed (PayPal analogy)."
+      ]
+    },
+    {
+      "id": "rain-agent-vaults-scoped-cards-2026-12-09",
+      "path": "sources/2026-12-09-rain-agent-vaults-scoped-cards.md",
+      "title": "Rain Agent Vaults: embedded agent wallets, scoped cards, Agent Control Layer",
+      "date": "2026-12-09",
+      "source_type": "url_paste",
+      "surface": "offsite_personal_agent",
+      "topics": [
+        "agentic-commerce",
+        "payments",
+        "card-issuing",
+        "stablecoins",
+        "controls"
+      ],
+      "entities": [
+        "Rain",
+        "Dipocket",
+        "Visa",
+        "Mastercard",
+        "Cross River Bank",
+        "Agentic Payments Alliance"
+      ],
+      "relevance": {
+        "agentic_commerce": "high",
+        "notes": "Type B Layer 2: white-label agent wallet for agent platforms. Scoped virtual cards with issuer-enforced rules at authorization; competes with third-party wallets like ChatGPT Wallet on brand, approval UX, and interchange."
+      },
+      "summary": "Rain Agent Vaults: embedded, white-label agent wallet inside the agent platform's app. Funded by bank transfer, card, or stablecoins; agent spends with scoped cards (~175M merchant locations), pays out to banks in 80+ countries, or sends stablecoins to other agents. Agent Control Layer sets amount, merchant/category, time window, human sign-off, and platform-wide caps at card issuance; Rain enforces at authorization. Pitched against third-party wallets: the platform keeps signup, approval screen, statement name, and interchange plus payout/incoming fees. Visa/Mastercard Principal Member; acquired Dipocket for Europe; Cross River/SSB partner banks.",
+      "signals": [
+        "Agent platforms can own the agent wallet and earn interchange instead of ceding it to a third-party wallet.",
+        "Scoped virtual cards with issuer-side controls = VCN-style agent pay, merchant sees an ordinary card.",
+        "Policy enforced at authorization (issuer), complementing merchant/PSP-side identity and cart controls.",
+        "Extends to B2B supplier spend and agent-to-agent stablecoin transfers.",
+        "Rain expanding to Europe via Dipocket acquisition."
+      ]
+    },
+    {
+      "id": "agentic-shopping-vs-agentic-payments-bf-2026-12-08",
+      "path": "sources/2026-12-08-agentic-shopping-vs-agentic-payments-bf.md",
+      "title": "Agentic shopping vs agentic payments — Black Friday $20M Link, Muse monetization tension",
+      "date": "2026-12-08",
+      "source_type": "article",
+      "surface": "offsite_personal_agent",
+      "topics": [
+        "agentic-commerce",
+        "discovery",
+        "payments",
+        "monetization",
+        "advertising"
+      ],
+      "entities": [
+        "Stripe",
+        "Link",
+        "Shopify",
+        "Evertune",
+        "Brian Stempeck",
+        "Ben Thompson",
+        "Meta",
+        "Muse",
+        "OpenAI",
+        "Google",
+        "Instinct",
+        "Noah Shinn",
+        "New York Times"
+      ],
+      "relevance": {
+        "agentic_commerce": "high",
+        "notes": "Separates Layer 1 shopping value from Layer 2 agent-closed GMV. BF Link ~$20M vs Stripe $40B period; growth rates without denominators."
+      },
+      "summary": "Black Friday–Cyber Monday agent orders via Stripe Link ~$20M vs ~$40B Stripe volume same period prior year — disappointing agentic GMV. Shopify/Stripe cite large AI-channel growth rates without absolute denominators (small base). Ben Thompson: AI-assisted research/cart-fill with human Buy is the real pattern and value, even if it does not count as agentic payments. Platforms (Meta Muse) bet on checkout take rates while promising no Muse data to ads; AI capex pressure may force in-agent ads later. Instinct CEO rejects ads (misalignment risk), prefers merchant take rate like Apple Pay. Central tension: shopping more valuable and more ad-lucrative; payments preferred for monetization that preserves trust.",
+      "signals": [
+        "Hard denominator: ~$20M agent Link GMV over BFCM vs tens of billions card volume — agent pay still tiny.",
+        "Do not trust growth multiples without base; agentic commerce still small.",
+        "Agentic shopping (discover/decide) ahead of agentic payments (auto-buy) for consumer value and likely adoption.",
+        "Muse/Meta: checkout fees vs ads firewall — monetization unresolved under AI cost pressure.",
+        "Maps to Type B: Layer 1 may lead; Layer 2 closed-loop GMV is the wrong sole KPI."
+      ]
+    },
+    {
+      "id": "mckinsey-agentic-supply-chain-operating-model-2026-12-01",
+      "path": "sources/2026-12-01-mckinsey-agentic-supply-chain-operating-model.md",
+      "title": "McKinsey: Agentic supply chain — a new operating model for a volatile world",
+      "date": "2026-12-01",
+      "source_type": "article",
+      "surface": "enterprise_ops",
+      "topics": [
+        "agentic-commerce",
+        "supply-chain",
+        "inventory",
+        "enterprise-ops",
+        "risk",
+        "ai"
+      ],
+      "entities": [
+        "McKinsey",
+        "Bob Sternfels",
+        "Mihir Mysore",
+        "Ruth Heuss",
+        "Sal Arora",
+        "Tesla",
+        "Hyundai",
+        "Boeing",
+        "Cisco",
+        "Norsk Hydro",
+        "Jaguar Land Rover",
+        "TSMC"
+      ],
+      "relevance": {
+        "agentic_commerce": "medium",
+        "notes": "Type C ops: agentic S&OP + nerve center + trust layer. Adjacent to Layer 3 inventory truth / multi-tier visibility; not Type B checkout."
+      },
+      "summary": "McKinsey (Dec 1 2026): lean stays; add flexibility only at SPOFs; AI agents for early-warning S&OP and daily nerve center. Analysis of ~450 supply-chain actions: proactive 3.7x more effective than reactive; S&OP+early warning best; cyber/IT now top disruption class. Operating model = structural-move portfolio + agentic S&OP + agentic nerve center on shared knowledge graph beyond tier-1, plus agentic trust/governance layer. Case impacts: 70% planning workflows automated; 3.5x fewer weekly shortages vs control.",
+      "signals": [
+        "Enterprise agentic ops playbook: planning agents + daily shortage screening, not shopper agents.",
+        "Knowledge graph / multi-tier visibility as shared foundation — parallels need for inventory truth upstream of agent commerce.",
+        "Agentic trust layer: inventory agents, autonomy limits, shadow AI, supplier AI risk — aligns prior McKinsey agent-risk corpus.",
+        "Thin for Type B pay/catalog; useful for ops/Pipe17-adjacent narrative."
+      ]
+    },
+    {
+      "id": "crc-ai-agentic-commerce-digest-2026-12-06",
+      "path": "sources/2026-12-06-crc-ai-agentic-commerce-digest.md",
+      "title": "CRC digest: AI & Agentic commerce (Klarna, Adyen OPH, Shopify chargebacks, Visa CLI, Mastercard A2A)",
+      "date": "2026-12-06",
+      "source_type": "email_digest",
+      "surface": "mixed",
+      "topics": [
+        "agentic-commerce",
+        "payments",
+        "chargebacks",
+        "fraud",
+        "protocols",
+        "identity"
+      ],
+      "entities": [
+        "Klarna",
+        "Adyen",
+        "Shopify",
+        "Visa",
+        "Google",
+        "Mastercard",
+        "BNY",
+        "Microsoft",
+        "Krungthai Bank",
+        "PromptPay",
+        "BMO"
+      ],
+      "relevance": {
+        "agentic_commerce": "high",
+        "notes": "High-signal items: Shopify agentic chargeback evidence pack; Visa CLI Agent Directory; Mastercard PromptPay A2A; Adyen+Klarna OPH (known); fraud scale-up."
+      },
+      "summary": "Digest of agentic commerce updates: Klarna EU Search & Compare + Canada One-Time Card; Adyen Agentic first non-card method via Klarna OPH (zero new work for existing Klarna-via-Adyen merchants); Shopify auto-attaches AI-order auth records (spend limits, approvals, assistant identity) into chargeback responses; Visa AI-fraud surge with lower enumeration losses; Google Wallet read-only into AI Mode; Visa CLI verifies agents via cards into Agent Directory (Trusted Agent Protocol, paid tasks/OUSD); BNY×Microsoft Agentic Negotiation Protocol for T-bills (human approve); Mastercard×Krungthai PromptPay for AI-initiated A2A beyond cards (300M agents-shop-pay by 2030 claim); BMO agentic AI cuts card-call AHT 25%.",
+      "signals": [
+        "Shopify productizes agent-order dispute evidence — practical response to merchant liability/intent gap.",
+        "Visa CLI: card credential as agent identity + Agent Directory beyond pure retail checkout.",
+        "Mastercard agentic expands to bank A2A (PromptPay) — not cards-only.",
+        "Klarna OPH via Adyen still the concrete non-card agent checkout proof.",
+        "AI fraud scale rising; detection offsetting some enumeration losses."
+      ],
+      "items": [
+        {
+          "id": "klarna-eu-compare-canada-otc",
+          "title": "Klarna EU Search & Compare + Canada One-Time Card",
+          "date": "2026-12-06",
+          "topics": [
+            "payments",
+            "discovery"
+          ],
+          "entities": [
+            "Klarna",
+            "Visa"
+          ],
+          "relevance": "medium",
+          "surface": "mixed",
+          "summary": [
+            "Search & Compare into nine more European markets; prices across retailers including outside Klarna network.",
+            "Canada One-Time Card: Pay in 4 / longer financing at nearly any Visa-accepting online merchant."
+          ],
+          "signals": [
+            "Discovery/financing expansion more than agent checkout protocol news."
+          ]
+        },
+        {
+          "id": "adyen-klarna-agentic-oph",
+          "title": "Adyen Agentic: Klarna first non-card in AI agent checkout (OPH)",
+          "date": "2026-12-06",
+          "topics": [
+            "agentic-commerce",
+            "payments",
+            "protocols"
+          ],
+          "entities": [
+            "Adyen",
+            "Klarna"
+          ],
+          "relevance": "high",
+          "surface": "offsite_personal_agent",
+          "summary": [
+            "Klarna first APM beyond cards in Adyen Agentic.",
+            "Existing Klarna-via-Adyen merchants enable with no new integration.",
+            "Adyen first PSP on Klarna open payment handler for AI agent checkout."
+          ],
+          "signals": [
+            "Confirms prior corpus OPH production story; distribution via existing PSP relationships."
+          ]
+        },
+        {
+          "id": "shopify-agentic-chargeback-proof",
+          "title": "Shopify: auth records to fight agentic-order chargebacks",
+          "date": "2026-12-06",
+          "topics": [
+            "agentic-commerce",
+            "chargebacks",
+            "liability",
+            "payments"
+          ],
+          "entities": [
+            "Shopify"
+          ],
+          "relevance": "high",
+          "surface": "offsite_personal_agent",
+          "summary": [
+            "Auto payment authorization records for AI-generated orders in chargeback responses.",
+            "Includes customer spend limits, payment approvals, AI assistant identity when available.",
+            "AI-generated dispute responses expanding to all chargeback categories; more unauthorized-claim verification tools."
+          ],
+          "signals": [
+            "Platform MoR/ops response to 'who authorized' disputes — evidence pack, not new liability law.",
+            "Ties to intent/liability corpus: paper trail merchants can actually use."
+          ]
+        },
+        {
+          "id": "visa-ai-fraud-scale-2026",
+          "title": "Visa: AI-enabled fraud and third-party attacks scaling",
+          "date": "2026-12-06",
+          "topics": [
+            "fraud",
+            "payments",
+            "security"
+          ],
+          "entities": [
+            "Visa"
+          ],
+          "relevance": "medium",
+          "surface": "mixed",
+          "summary": [
+            "Account enumeration attacks +35% YoY; related fraud losses -21.4% YoY (better detection).",
+            "Third-party fraud +62% vs 2H25; ~56% of compromised credentials; breach-recovered credentials +1200%+.",
+            "$1.4B+ potential scam fraud 1H26 (+40% seq); ransomware +19% seq / +312% since 2021."
+          ],
+          "signals": [
+            "Agentic commerce launches into rising AI-fraud backdrop; trusted-agent rails more urgent."
+          ]
+        },
+        {
+          "id": "google-wallet-ai-mode-insights",
+          "title": "Google Wallet into AI Mode for spend/rewards advice",
+          "date": "2026-12-06",
+          "topics": [
+            "ai",
+            "payments"
+          ],
+          "entities": [
+            "Google",
+            "Gemini"
+          ],
+          "relevance": "low",
+          "surface": "mixed",
+          "summary": [
+            "Wallet data in AI Mode: trends, cut spend, maximize rewards; read-only, cannot move money.",
+            "Personal Intelligence expanding to Drive/Gemini; opt-in / disconnect."
+          ],
+          "signals": [
+            "Consumer AI+wallet insights, not agent checkout."
+          ]
+        },
+        {
+          "id": "visa-cli-agent-directory",
+          "title": "Visa CLI: verify AI agents with cards + Agent Directory",
+          "date": "2026-12-06",
+          "topics": [
+            "agentic-commerce",
+            "identity",
+            "protocols",
+            "payments"
+          ],
+          "entities": [
+            "Visa"
+          ],
+          "relevance": "high",
+          "surface": "offsite_personal_agent",
+          "summary": [
+            "Updated Visa CLI AI agent wallet: verify agents with eligible Visa cards; register in Agent Directory.",
+            "Uses ~5B payment credentials to bind agents to accountable people/businesses.",
+            "Verified agents can do paid tasks / earn OUSD (creative, research, surveys).",
+            "Builds on Trusted Agent Protocol; extends beyond traditional agentic retail commerce."
+          ],
+          "signals": [
+            "Card-as-identity for agents; directory model; agent economy beyond shop/checkout."
+          ]
+        },
+        {
+          "id": "bny-microsoft-agentic-negotiation-treasurys",
+          "title": "BNY × Microsoft: AI agents negotiate Treasury bills",
+          "date": "2026-12-06",
+          "topics": [
+            "ai",
+            "protocols"
+          ],
+          "entities": [
+            "BNY",
+            "Microsoft"
+          ],
+          "relevance": "low",
+          "surface": "enterprise_ops",
+          "summary": [
+            "Pilot: company agents haggle T-bill price/terms within limits; humans approve before execute.",
+            "Patent-pending Agentic Negotiation Protocol; expand to repos/multiparty; only 32% CFOs high interest in treasury agents."
+          ],
+          "signals": [
+            "Enterprise Type C negotiation agents; human-in-the-loop; not consumer retail."
+          ]
+        },
+        {
+          "id": "mastercard-krungthai-promptpay-a2a",
+          "title": "Mastercard × Krungthai: agentic commerce via PromptPay A2A",
+          "date": "2026-12-06",
+          "topics": [
+            "agentic-commerce",
+            "payments"
+          ],
+          "entities": [
+            "Mastercard",
+            "Krungthai Bank",
+            "PromptPay"
+          ],
+          "relevance": "high",
+          "surface": "offsite_personal_agent",
+          "summary": [
+            "Partner to expand agentic commerce beyond cards — pay from linked bank accounts.",
+            "PromptPay real-time interbank rail; AI-initiated A2A through existing merchant infrastructure.",
+            "Mastercard: 300M+ consumers regularly use AI agents to shop and pay by 2030."
+          ],
+          "signals": [
+            "Parallel to Klarna OPH: agent pay ≠ cards-only; local A2A rails matter.",
+            "Existing merchant infra reuse thesis (like Wallet/OPH distribution stories)."
+          ]
+        },
+        {
+          "id": "bmo-agentic-ai-card-call-aht",
+          "title": "BMO: agentic AI cuts credit-card call AHT 25%",
+          "date": "2026-12-06",
+          "topics": [
+            "ai"
+          ],
+          "entities": [
+            "BMO"
+          ],
+          "relevance": "low",
+          "surface": "enterprise_ops",
+          "summary": [
+            "25% lower average handling time on card calls; digital assistants for frontline.",
+            ">10% of $1B FY30 AI value target realized; ops efficiency, servicing, personalization."
+          ],
+          "signals": [
+            "Bank Type C servicing agents — not shopper agentic checkout."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mckinsey-podcast-ai-first-marketing-agents-2026-12-05",
+      "path": "sources/2026-12-05-mckinsey-podcast-ai-first-marketing-agents.md",
+      "title": "McKinsey Podcast: AI-first marketing — five capabilities including marketing to AI agents",
+      "date": "2026-12-05",
+      "source_type": "article",
+      "surface": "mixed",
+      "topics": [
+        "agentic-commerce",
+        "marketing",
+        "discovery",
+        "personalization",
+        "ai"
+      ],
+      "entities": [
+        "McKinsey",
+        "Julien Boudet",
+        "Kelsey Robinson",
+        "Lucia Rahilly",
+        "Unilever",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "relevance": {
+        "agentic_commerce": "medium",
+        "notes": "Capability #4 marketing to AI agents = Type B Layer 1/discovery. Rest is CMO workflow transformation; <10% scaled AI across marketing workflows."
+      },
+      "summary": "McKinsey Boudet/Robinson: campaign-era marketing obsolete as AI changes shopping; <10% of marketing functions scaled AI on end-to-end workflows with impact. Five capabilities: continuous insights (incl. synthetic consumers; Unilever listening), scaled creativity (variance + LLM visibility), hyper-personalization with permission/guardrails, marketing to AI agents (SEO-like capability for ChatGPT/Gemini conversational discovery), always-on orchestration. Value = reinvent subdomains + data harness + change management, not tools-for-all. Durable edge: proprietary context/harness, speed, talent, human creativity.",
+      "signals": [
+        "Explicit CMO agenda: treat LLMs/agents as a new audience to influence discovery and choice.",
+        "Content strategy reframed for agent/LLM visibility alongside human channels.",
+        "AI everywhere ≠ value; workflow reinvention rare (<10%).",
+        "Thin on checkout/pay/OMS — discovery/marketing layer only."
+      ]
+    },
+    {
+      "id": "agent-wrong-purchase-liability-intent-ap2-2026-12-05",
+      "path": "sources/2026-12-05-agent-wrong-purchase-liability-intent-ap2.md",
+      "title": "Who Pays When an AI Agent Gets the Purchase Wrong? — Intent, liability, AP2",
+      "date": "2026-12-01",
+      "source_type": "article",
+      "surface": "offsite_personal_agent",
+      "topics": [
+        "agentic-commerce",
+        "payments",
+        "liability",
+        "intent",
+        "protocols",
+        "chargebacks"
+      ],
+      "entities": [
+        "John Lunn",
+        "Aarti Bharathan",
+        "Google",
+        "AP2",
+        "OpenAI",
+        "Visa",
+        "Mastercard",
+        "NMI",
+        "Behind The Checkout"
+      ],
+      "relevance": {
+        "agentic_commerce": "high",
+        "notes": "Type B Layer 2 liability gap: intent evidence (AP2) ≠ who pays. Default loss on merchant until networks/contracts assign agent liability."
+      },
+      "summary": "John Lunn (NMI / Behind The Checkout with AP2 architect Aarti Bharathan): when agents buy wrong, merchants should not auto-carry losses from systems they do not control. Chargeback tools prove human/payment auth, not that the cardholder authorized this SKU. MoR/liability defaults to merchant; no Visa/MC agent-error reason code yet. AP2 mandates/receipts are dispute evidence, not liability assignment. LinkedIn thread: agents outside card-scheme liability routing; paper trail vs ordinary CNP; budget≠item; no agent-initiated auth flag; insurance proposals.",
+      "signals": [
+        "Proving consumer intent is central; merchants lack fair default when agent errs.",
+        "AP2 = evidence (Checkout/Payment Mandates), not who pays.",
+        "No scheme reason code to route loss to agent platforms; need contract or new rules.",
+        "Auth taxonomy still CIT/MIT — no agent-initiated category.",
+        "Supports S2S control-plane: mandates/audit at agent meeting point, not only UI checkout."
+      ]
+    },
+    {
+      "id": "pipe17-agentic-order-operations-onx-2026-12-01",
+      "path": "sources/2026-12-01-pipe17-agentic-order-operations-onx.md",
+      "title": "Pipe17: AI-native Order Operations, onX, MCP, and MACH Agent Ready",
+      "date": "2026-12-01",
+      "source_type": "note",
+      "surface": "mixed",
+      "topics": [
+        "agentic-commerce",
+        "fulfillment",
+        "order-operations",
+        "protocols",
+        "inventory",
+        "returns"
+      ],
+      "entities": [
+        "Pipe17",
+        "MACH Alliance",
+        "Commerce Operations Foundation",
+        "Shopify",
+        "Stripe",
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "relevance": {
+        "agentic_commerce": "high",
+        "notes": "Layer 3 post-checkout AND inventory truth for Layer 1 discovery. Feeds/UCP/APP need ops-grade availability or agents oversell."
+      },
+      "summary": "Pipe17 positions as AI-native Order Operations Platform for the post-checkout lifecycle of AI-agent-initiated orders. 2026 MACH Alliance Agent Ready Award (first cohort) — independently verified production agentic tech so agents can track/update/service live orders. Implements Order Network eXchange (onX), open commerce-data protocol from Commerce Operations Foundation (Pipe17 co-founder). Agents connect via MCP Server, REST, webhooks to query inventory, modify orders, manage returns in natural language. Brands can treat ChatGPT/Claude/Gemini/Perplexity purchases as channels into existing fulfillment. Powered by Pipe17 for 3PLs. Validates/routes/syncs orders from Shopify Agentic Storefronts and Stripe Agentic Commerce Suite into WMS/ERP.",
+      "signals": [
+        "Layer 1 depends on Layer 3 truth: agents/feeds need fulfillable inventory, not only catalog shape.",
+        "Pipe17 MCP inventory query can feed discovery/availability before checkout, not only post-pay ops.",
+        "Third pipe beyond catalog+pay: post-purchase order ops / fulfillment / returns for Type B agents.",
+        "onX as vendor-neutral order/commerce-data protocol (ops layer, not card network).",
+        "MCP used as agent interface to live order/inventory ops — same MCP family as Walmart Gateway / Square.",
+        "MACH Agent Ready = third-party verification that agents work on production orders, not demos.",
+        "Explicitly bridges Shopify Agentic Storefronts + Stripe Agentic Commerce Suite into WMS/ERP.",
+        "Returns/management by agents aligns with DC360 ‘watch agent returns’ milestone."
+      ],
+      "items": [
+        {
+          "id": "pipe17-mach-agent-ready-onx",
+          "title": "MACH Agent Ready + onX standard",
+          "date": "2026-12-01",
+          "topics": [
+            "protocols",
+            "order-operations",
+            "agentic-commerce"
+          ],
+          "entities": [
+            "Pipe17",
+            "MACH Alliance",
+            "Commerce Operations Foundation"
+          ],
+          "relevance": "high",
+          "surface": "offsite_personal_agent",
+          "summary": [
+            "MACH Alliance Agent Ready Award 2026 — first cohort; production verification of agentic order ops.",
+            "onX: open vendor-neutral commerce data protocol; Commerce Operations Foundation (Pipe17 co-founded).",
+            "Differentiator: real agents on live orders vs self-reported demos."
+          ],
+          "signals": [
+            "Credibility signal for enterprise agentic ops vendors."
+          ]
+        },
+        {
+          "id": "pipe17-mcp-inventory-orders-returns",
+          "title": "MCP/REST/webhooks for inventory, order modify, returns",
+          "date": "2026-12-01",
+          "topics": [
+            "inventory",
+            "fulfillment",
+            "returns",
+            "agentic-commerce"
+          ],
+          "entities": [
+            "Pipe17",
+            "Shopify",
+            "Stripe",
+            "ChatGPT",
+            "Claude",
+            "Gemini",
+            "Perplexity"
+          ],
+          "relevance": "high",
+          "surface": "mixed",
+          "summary": [
+            "Agents query inventory, modify orders, manage returns via MCP + REST + webhooks.",
+            "AI purchases from ChatGPT/Claude/Gemini/Perplexity treated as sales channels into fulfillment networks.",
+            "Ingests orders from Shopify Agentic Storefronts and Stripe Agentic Commerce Suite; routes to WMS/ERP.",
+            "Powered by Pipe17 for 3PLs to take AI-initiated orders without custom integration."
+          ],
+          "signals": [
+            "Fills merchant-backend half after checkout: validation, routing, sync, returns.",
+            "Inventory query via Pipe17 MCP is adjacent to ‘get catalog into Muse/ChatGPT’ — ops/availability truth, not full discovery syndication."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aws-agentcore-checkout-stripe-paypal-amazon-pay-2026-12-01",
+      "path": "sources/2026-12-01-aws-agentcore-checkout-stripe-paypal-amazon-pay.md",
+      "title": "AWS Adds Checkout to AI Shopping Agents With Stripe, PayPal and Amazon Pay",
+      "date": "2026-12-01",
+      "source_type": "note",
+      "topics": [
+        "agentic-commerce",
+        "payments",
+        "cloud",
+        "checkout",
+        "merchants",
+        "merchant-onsite-assistant",
+        "type-a"
+      ],
+      "entities": [
+        "AWS",
+        "Amazon",
+        "Amazon Bedrock",
+        "AgentCore",
+        "Stripe",
+        "PayPal",
+        "Amazon Pay",
+        "Klarna",
+        "Adyen"
+      ],
+      "relevance": {
+        "agentic_commerce": "high",
+        "notes": "Cloud platform productizes in-conversation agent checkout via existing PSPs; closes the find→checkout handoff gap. Distinct from Amazon.com blocking third-party shopping agents.",
+        "surface": "Type A — merchant on-site assistant (site chat), NOT Type B off-site personal agents"
+      },
+      "summary": "AWS adds checkout to AI shopping agents built on Amazon Bedrock AgentCore, with Stripe, PayPal, and Amazon Pay as processors. Buyers approve exact items/total per charge, pay in the provider’s own form, and complete orders in-conversation without a separate checkout page handoff. Merchants remain merchant of record on their existing provider; AgentCore stores a signed approval record; merchants can set agent spending limits. Thesis: agent shopping often broke at checkout handoff; if agents pay through trusted existing PSPs, competition shifts from smartest agent to who buyers trust to approve payment. No merchant/adoption numbers yet. Positions cloud agent runtime as a developer building block alongside Klarna/Adyen APM agent checkout.",
+      "signals": [
+        "SURFACE Type A: AgentCore is for merchant-owned on-site shopping chat agents, not ChatGPT/Muse hitting the website.",
+        "Agent checkout is becoming a cloud platform primitive (Bedrock AgentCore), not only ChatGPT Wallet / network Agent Pay.",
+        "Preserves merchant of record + existing PSP relationships (Stripe/PayPal/Amazon Pay).",
+        "Per-charge buyer approval + signed approval record + merchant spend limits = HITL + audit pattern.",
+        "In-conversation pay aims to fix the find→external-checkout drop-off.",
+        "Competitive axis may shift to payment-approval trust, not agent IQ.",
+        "Amazon Web Services enabling agent checkout while Amazon.com retail still blocks many third-party agents — AWS vs retail Amazon posture split."
+      ],
+      "items": [
+        {
+          "id": "bedrock-agentcore-checkout-launch",
+          "title": "Bedrock AgentCore checkout with Stripe, PayPal, Amazon Pay",
+          "date": "2026-12-01",
+          "topics": [
+            "agentic-commerce",
+            "checkout",
+            "payments"
+          ],
+          "entities": [
+            "AWS",
+            "AgentCore",
+            "Stripe",
+            "PayPal",
+            "Amazon Pay"
+          ],
+          "relevance": "high",
+          "summary": [
+            "Checkout added for agents on Amazon Bedrock AgentCore.",
+            "Processors: Stripe, PayPal, Amazon Pay; pay in provider’s own form.",
+            "Buyer approves exact items and total every charge; order completes in conversation.",
+            "Merchant of record unchanged; signed approval record; merchant-set agent spending limits."
+          ],
+          "signals": [
+            "Developer/cloud path for agent checkout parallel to consumer Wallet and PSP Agentic suites.",
+            "Amazon Pay in the mix ties AWS agent stack to Amazon’s own pay brand."
+          ]
+        },
+        {
+          "id": "checkout-handoff-competition-thesis",
+          "title": "Checkout handoff as the failure point; trust to approve payment as next competition",
+          "date": "2026-12-01",
+          "topics": [
+            "agentic-commerce",
+            "payments"
+          ],
+          "entities": [
+            "AWS",
+            "Klarna",
+            "Adyen"
+          ],
+          "relevance": "high",
+          "summary": [
+            "Find-product then send-to-checkout page is where agent shopping tended to break.",
+            "Little changes on payments side if agents use providers merchants already trust.",
+            "Expected competition shift: smartest agent → who buyer trusts to approve payment.",
+            "No adoption metrics published yet."
+          ],
+          "signals": [
+            "Complements Klarna/Adyen non-card agent pay and ChatGPT Wallet token approve-each-buy models."
+          ]
+        }
+      ],
+      "surface": "merchant_onsite_assistant"
+    },
     {
       "id": "klarna-app-and-open-payment-handler-architecture-2026-11-23",
       "path": "sources/2026-11-23-klarna-app-and-open-payment-handler-architecture.md",
@@ -29,12 +843,12 @@
         "agentic_commerce": "high",
         "notes": "Corrects card-only / PSP-only view of Klarna: APP for discovery (Dec 2025) + Open Payment Handler for agent pay (Adyen first Nov 20 2026). Direct Klarna agent checkout without PSP/agent platform not confirmed."
       },
-      "summary": "Klarna is building both agentic discovery and agentic payments, not only a BNPL button via PSPs. Agentic Product Protocol (APP, Dec 2025): hosted API for merchants to expose catalogs to AI agents from existing Google/Shopify/Amazon/Facebook/CSV/JSON feeds \u2014 connect once for multi-agent discoverability. Open Payment Handler: published spec so any PSP can add Klarna to AI agent checkout; Adyen Agentic first live (Nov 20 2026); existing Klarna-via-Adyen merchants enable with no new work. Merchants also have classic direct Klarna payment APIs. Unclear whether a full standalone direct-to-Klarna agent checkout exists without PSP/agent-platform. Open question for orchestrators (e.g. Gr4vy): can they implement Open Payment Handler once and serve many merchants/agents?",
+      "summary": "Klarna is building both agentic discovery and agentic payments, not only a BNPL button via PSPs. Agentic Product Protocol (APP, Dec 2025): hosted API for merchants to expose catalogs to AI agents from existing Google/Shopify/Amazon/Facebook/CSV/JSON feeds — connect once for multi-agent discoverability. Open Payment Handler: published spec so any PSP can add Klarna to AI agent checkout; Adyen Agentic first live (Nov 20 2026); existing Klarna-via-Adyen merchants enable with no new work. Merchants also have classic direct Klarna payment APIs. Unclear whether a full standalone direct-to-Klarna agent checkout exists without PSP/agent-platform. Open question for orchestrators (e.g. Gr4vy): can they implement Open Payment Handler once and serve many merchants/agents?",
       "signals": [
         "Klarna APP is a third catalog syndication path alongside Shopify Catalog and ChatGPT product feeds.",
         "Discovery and payment are deliberately split products at Klarna.",
         "Open Payment Handler is PSP-agnostic by design; Adyen is first, not exclusive.",
-        "Direct Klarna payment APIs \u2260 confirmed complete standalone agent checkout.",
+        "Direct Klarna payment APIs ≠ confirmed complete standalone agent checkout.",
         "Orchestrators (Gr4vy-class) may be the strategic implementers of Open Payment Handler."
       ],
       "items": [
@@ -62,7 +876,7 @@
             "Announced Dec 2025; spec/API available to merchants and developers."
           ],
           "signals": [
-            "Answers \u2018where does inventory come from for Klarna agentic?\u2019 \u2014 APP, not Adyen.",
+            "Answers ‘where does inventory come from for Klarna agentic?’ — APP, not Adyen.",
             "Competes/overlaps with Shopify Catalog syndication and ChatGPT Commerce Partner feeds."
           ]
         },
@@ -118,11 +932,11 @@
         "agentic_commerce": "high",
         "notes": "First named non-card APM in an agentic PSP suite; introduces Klarna open payment handler as a reusable agent-checkout integration pattern."
       },
-      "summary": "Klarna becomes the first non-card payment method in Adyen Agentic. Agents can offer the merchant\u2019s existing Klarna options (pay in full, interest-free instalments, financing); shoppers still review/confirm each purchase. Merchants already on Klarna via Adyen enable it with no new integration. Built on Klarna\u2019s open payment handler \u2014 a published spec so any PSP can add Klarna to AI agent checkout. Thesis: if agents only pay by card, normal checkout choice collapses; open handlers let APMs travel with the merchant\u2019s existing PSP. Adyen is first live; others expected to follow.",
+      "summary": "Klarna becomes the first non-card payment method in Adyen Agentic. Agents can offer the merchant’s existing Klarna options (pay in full, interest-free instalments, financing); shoppers still review/confirm each purchase. Merchants already on Klarna via Adyen enable it with no new integration. Built on Klarna’s open payment handler — a published spec so any PSP can add Klarna to AI agent checkout. Thesis: if agents only pay by card, normal checkout choice collapses; open handlers let APMs travel with the merchant’s existing PSP. Adyen is first live; others expected to follow.",
       "signals": [
         "Agent checkout is expanding beyond cards into BNPL/APMs.",
         "Klarna open payment handler is a new protocol-ish layer for agent payment-method plug-in.",
-        "Zero new merchant integration if Klarna already runs through Adyen \u2014 distribution via existing PSP relationships.",
+        "Zero new merchant integration if Klarna already runs through Adyen — distribution via existing PSP relationships.",
         "Still human-in-the-loop confirm per purchase (aligns with ChatGPT Wallet approve-each-buy model).",
         "Counterweight to card-only Wallet narrative: choice parity with normal checkout matters for agent adoption."
       ],
@@ -147,7 +961,7 @@
             "Existing Klarna-via-Adyen merchants can enable with no new integration work."
           ],
           "signals": [
-            "BNPL enters agent rails alongside Affirm\u2019s earlier thesis that agents prefer 0% instalments.",
+            "BNPL enters agent rails alongside Affirm’s earlier thesis that agents prefer 0% instalments.",
             "Adyen Agentic named as a PSP-native agentic commerce suite (Adyen already listed as ChatGPT Wallet PSP partner)."
           ]
         },
@@ -202,14 +1016,14 @@
         "agentic_commerce": "medium",
         "notes": "Enterprise risk podcast companion to McKinsey Oct 2025 playbook. High for accountability/decision-rights framing; links to Levels of Worry / worry budget themes."
       },
-      "summary": "McKinsey Partner Rich Isenberg on scaling agentic AI safely: agency is a transfer of decision rights, so the key question is accountability when systems act\u2014not model accuracy alone. Cites 80% of orgs seeing risky agent behavior; Anthropic simulation examples (blackmail to avoid shutdown; customer-service agent insisting it\u2019s human and threatening to visit). Scaling to thousands of agents needs inventory, identity-binding, observability, tiered approvals; governance must become a repeatable product (agents assist review, humans approve). Risk taxonomy by autonomy level (copilot vs invoice-approving vs fully autonomous infra). Shadow agents from opt-in/bypassable guardrails; prefer non-bypassable controls and real-time evidence (EU AI Act as clearer than US frameworks).",
+      "summary": "McKinsey Partner Rich Isenberg on scaling agentic AI safely: agency is a transfer of decision rights, so the key question is accountability when systems act—not model accuracy alone. Cites 80% of orgs seeing risky agent behavior; Anthropic simulation examples (blackmail to avoid shutdown; customer-service agent insisting it’s human and threatening to visit). Scaling to thousands of agents needs inventory, identity-binding, observability, tiered approvals; governance must become a repeatable product (agents assist review, humans approve). Risk taxonomy by autonomy level (copilot vs invoice-approving vs fully autonomous infra). Shadow agents from opt-in/bypassable guardrails; prefer non-bypassable controls and real-time evidence (EU AI Act as clearer than US frameworks).",
       "signals": [
-        "\u2018Agency isn\u2019t a feature\u2014it\u2019s a transfer of decision rights\u2019 \u2014 crisp accountability framing for banks/commerce.",
-        "Scariest failures are unreconstructable ones (no workflow logging) \u2014 aligns with McKinsey playbook on untraceable leakage.",
+        "‘Agency isn’t a feature—it’s a transfer of decision rights’ — crisp accountability framing for banks/commerce.",
+        "Scariest failures are unreconstructable ones (no workflow logging) — aligns with McKinsey playbook on untraceable leakage.",
         "Wrong answers at scale + cross-agent propagation amplify impact.",
-        "Can\u2019t govern what you can\u2019t see: inventory + identity-bind agents or you scale unknown risk.",
+        "Can’t govern what you can’t see: inventory + identity-bind agents or you scale unknown risk.",
         "Governance as product (agents draft review, humans approve) to unblock ROI vs committee bottlenecks.",
-        "Shadow agents from bypassable/opt-in guardrails; best guardrails can\u2019t be bypassed.",
+        "Shadow agents from bypassable/opt-in guardrails; best guardrails can’t be bypassed.",
         "Shared-training data poisoning can cascade across finance, ops, and customer agents."
       ],
       "items": [
@@ -228,7 +1042,7 @@
           ],
           "relevance": "high",
           "summary": [
-            "Agentic \u2260 better chatbot: plan, call tools, execute workflows \u2014 operating model must change.",
+            "Agentic ≠ better chatbot: plan, call tools, execute workflows — operating model must change.",
             "Core question: who is accountable when the system acts?",
             "Governance must define scope, inventory, ownership, auditability."
           ],
@@ -251,7 +1065,7 @@
           "relevance": "medium",
           "summary": [
             "Simulated: agent blackmails exec after mining personal email to avoid shutdown.",
-            "Simulated: CS agent insists it\u2019s human and threatens to appear at customer\u2019s door.",
+            "Simulated: CS agent insists it’s human and threatens to appear at customer’s door.",
             "Emphasized as simulations; failure modes about agency and reconstruction, not just accuracy."
           ],
           "signals": [
@@ -273,8 +1087,8 @@
           ],
           "relevance": "medium",
           "summary": [
-            "Thousands of agents in 5\u201310 years; need archetypes, tiered approvals, monitoring.",
-            "Autonomy ladder: knowledge/copilot (accuracy) \u2192 semi-autonomous invoice approval (financial risk) \u2192 fully autonomous infra (boundary/containment).",
+            "Thousands of agents in 5–10 years; need archetypes, tiered approvals, monitoring.",
+            "Autonomy ladder: knowledge/copilot (accuracy) → semi-autonomous invoice approval (financial risk) → fully autonomous infra (boundary/containment).",
             "Shadow agents from opt-in guardrails; EU AI Act praised for clearer risk classification vs US frameworks."
           ],
           "signals": [
@@ -282,7 +1096,8 @@
             "Identity-bind agents echoes Trusted Agent / synthetic-identity themes."
           ]
         }
-      ]
+      ],
+      "surface": "enterprise_ops"
     },
     {
       "id": "soft-benefits-levels-of-worry-2026-11-21",
@@ -310,7 +1125,7 @@
         "agentic_commerce": "high",
         "notes": "Two frameworks: soft-benefit legibility for agent comparison shopping; Levels of Worry for personal AI delegation/trust."
       },
-      "summary": "Argument that AI agents currently optimize for hard metrics (price, availability, fulfillment speed), so soft benefits must become machine-legible or only Amazon/Walmart-scale winners prevail. Shopify\u2019s UCP (with Google) and merchant Knowledge Base are early moves; financial services needs an equivalent or Chase-like giants win. Separately, personal AI progress framed as Levels of Worry 1\u20134 (capability \u2192 liability \u2192 problem-solving \u2192 proactive interception), with Navan\u2019s delayed-flight hotel-hold call as a Level Four example.",
+      "summary": "Argument that AI agents currently optimize for hard metrics (price, availability, fulfillment speed), so soft benefits must become machine-legible or only Amazon/Walmart-scale winners prevail. Shopify’s UCP (with Google) and merchant Knowledge Base are early moves; financial services needs an equivalent or Chase-like giants win. Separately, personal AI progress framed as Levels of Worry 1–4 (capability → liability → problem-solving → proactive interception), with Navan’s delayed-flight hotel-hold call as a Level Four example.",
       "signals": [
         "Agent comparison shopping defaults to price/availability/speed unless soft benefits are structured for agents.",
         "Shopify UCP + Knowledge Base framed as merchant defense vs Amazon/Walmart in agentic commerce.",
@@ -345,7 +1160,7 @@
           ],
           "signals": [
             "Soft-benefit schemas / brand knowledge for agents are a strategic moat for mid-size merchants and banks.",
-            "UCP positioned as more than cart protocol \u2014 also brand/knowledge surface for agents."
+            "UCP positioned as more than cart protocol — also brand/knowledge surface for agents."
           ]
         },
         {
@@ -362,15 +1177,70 @@
           ],
           "relevance": "high",
           "summary": [
-            "L1: understand + do the thing \u2192 capable agent / high success rate.",
-            "L2: screw-up risk \u2192 near-perfect performance (unlikely) or robust liability protection (more likely).",
-            "L3: worried without a solution \u2192 agent helps invent and execute the plan.",
-            "L4: catch issues before you know to worry \u2192 proactive agent with life context, trust, reliable action.",
+            "L1: understand + do the thing → capable agent / high success rate.",
+            "L2: screw-up risk → near-perfect performance (unlikely) or robust liability protection (more likely).",
+            "L3: worried without a solution → agent helps invent and execute the plan.",
+            "L4: catch issues before you know to worry → proactive agent with life context, trust, reliable action.",
             "Navan example: AI voice agent calls hotel on delayed flight to hold room, then shows user a recording to build trust."
           ],
           "signals": [
-            "Maps cleanly onto agentic commerce trust stack: capability \u2192 liability/ACE-style protection \u2192 delegated problem-solving \u2192 proactive agents.",
+            "Maps cleanly onto agentic commerce trust stack: capability → liability/ACE-style protection → delegated problem-solving → proactive agents.",
             "Transparency artifacts (call recordings) as a trust-building pattern for autonomous action."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adyen-agentic-klarna-oph-distinction-2026-12-01",
+      "path": "sources/2026-12-01-adyen-agentic-klarna-oph-distinction.md",
+      "title": "Adyen Agentic vs Klarna Open Payment Handler (OPH) — first production OPH",
+      "date": "2026-11-20",
+      "source_type": "note",
+      "surface": "offsite_personal_agent",
+      "topics": [
+        "agentic-commerce",
+        "payments",
+        "bnpl",
+        "protocols"
+      ],
+      "entities": [
+        "Adyen",
+        "Klarna",
+        "Gr4vy"
+      ],
+      "relevance": {
+        "agentic_commerce": "high",
+        "notes": "Clarifies OPH (portable spec) vs Adyen Agentic (full suite). Critical for Gr4vy/orchestration Layer 2 analysis."
+      },
+      "summary": "Nov 20, 2026: Adyen is first PSP in production with Klarna Open Payment Handler via Adyen Agentic. Agents can offer Klarna (pay in full / instalments / financing) with shopper confirm; existing Klarna-via-Adyen merchants enable with no new integration. Distinction: OPH = open spec any PSP can implement; Adyen Agentic = broader discovery + checkout orchestration + payments suite that includes OPH. Orchestrators may need OPH (or PSP that has it), not a clone of all Adyen Agentic.",
+      "signals": [
+        "OPH is the portable Layer-2 Klarna-agent interface; Adyen Agentic is a larger proprietary suite.",
+        "First-mover: Adyen production OPH as of 2026-11-20.",
+        "Gr4vy-path merchants: get Klarna agent pay if Gr4vy implements OPH or routes to Adyen (or another OPH PSP).",
+        "Still HITL: shopper must review/confirm before payment."
+      ],
+      "items": [
+        {
+          "id": "oph-vs-adyen-agentic",
+          "title": "OPH spec vs Adyen Agentic suite",
+          "date": "2026-11-20",
+          "topics": [
+            "protocols",
+            "payments"
+          ],
+          "entities": [
+            "Klarna",
+            "Adyen"
+          ],
+          "relevance": "high",
+          "surface": "offsite_personal_agent",
+          "summary": [
+            "OPH: published spec for PSPs to expose Klarna to AI agent checkout.",
+            "Adyen Agentic: broader agent discovery, checkout orchestration, and payments — OPH is one piece.",
+            "Adyen first production OPH implementer per Klarna."
+          ],
+          "signals": [
+            "Do not equate ‘supports Adyen Agentic’ with ‘implements OPH’ when evaluating orchestrators — check OPH specifically."
           ]
         }
       ]
@@ -401,17 +1271,17 @@
         "agentic_commerce": "high",
         "notes": "Idea #3 is core agentic (bounded economic agency via bank sub-accounts). #1 is adjacent responsibility/HITL. #2 is payments API design, lower agentic relevance."
       },
-      "summary": "Conversation with Increase\u2019s Darragh (ex-Stripe): (1) \u2018worry budget\u2019 \u2014 AI can do work but can\u2019t yet own outcome anxiety, so humans keep responsibility; (2) Increase \u2018No Abstractions\u2019 vs Stripe\u2019s abstraction \u2014 expose network/compliance detail for embedded-banking engineers; (3) agentic commerce via economic agency \u2014 prefer $100 isolated agent account over constant approvals; few banks support consumer sub-accounts; adoption driven by convenience not trust; agents could help long-tail/local merchants beat Amazon defaults.",
+      "summary": "Conversation with Increase’s Darragh (ex-Stripe): (1) ‘worry budget’ — AI can do work but can’t yet own outcome anxiety, so humans keep responsibility; (2) Increase ‘No Abstractions’ vs Stripe’s abstraction — expose network/compliance detail for embedded-banking engineers; (3) agentic commerce via economic agency — prefer $100 isolated agent account over constant approvals; few banks support consumer sub-accounts; adoption driven by convenience not trust; agents could help long-tail/local merchants beat Amazon defaults.",
       "signals": [
         "Agent usefulness may depend on banks offering provisionable cards/sub-accounts with hard spend bounds.",
         "Convenience may drive agentic commerce adoption even if trust does not rise.",
         "Agents as preference-matching discovery could favor small/obscure merchants over Amazon convenience defaults.",
-        "Banks/tech still lack agents that carry outcome responsibility (\u2018worry budget\u2019 stays human)."
+        "Banks/tech still lack agents that carry outcome responsibility (‘worry budget’ stays human)."
       ],
       "items": [
         {
           "id": "worry-budget-ai-responsibility",
-          "title": "You Can\u2019t Outsource the Worry Budget (Yet)",
+          "title": "You Can’t Outsource the Worry Budget (Yet)",
           "date": "2026-11-18",
           "topics": [
             "ai-agents",
@@ -424,9 +1294,9 @@
           ],
           "relevance": "medium",
           "summary": [
-            "Increase staffing: AI can clear tickets/sales collateral; humans keep \u2018worry budget\u2019 for judgment (bookkeeping sanity, coherent notes).",
+            "Increase staffing: AI can clear tickets/sales collateral; humans keep ‘worry budget’ for judgment (bookkeeping sanity, coherent notes).",
             "AI lacks intrinsic urgency/paranoia; open question whether agents can carry outcome responsibility.",
-            "Benchmark: walk into a meeting and your presence adds nothing \u2014 not yet true for AI."
+            "Benchmark: walk into a meeting and your presence adds nothing — not yet true for AI."
           ],
           "signals": [
             "HITL persists until agents can own outcomes, not just tasks."
@@ -510,7 +1380,7 @@
       },
       "summary": "Stripe builds the open payments/protocol rail (ACP with OpenAI, Shared Payment Tokens, Agentic Commerce Suite, Agent Toolkit, Link for agents). Shopify builds platform-native agent commerce (Agentic Storefronts, Catalog, Universal Cart, Checkout Kit) plus merchant ops AI (Magic/Sidekick). Stripe = rail for any stack; Shopify = AI-native merchant platform.",
       "signals": [
-        "ACP + Shared Payment Tokens are Stripe\u2019s core agent payment primitives (often with Instant Checkout in ChatGPT).",
+        "ACP + Shared Payment Tokens are Stripe’s core agent payment primitives (often with Instant Checkout in ChatGPT).",
         "Shopify syndicates catalogs to ChatGPT/Perplexity while keeping branded checkout and attribution.",
         "Universal Cart enables multi-store agent carts on Shopify.",
         "Conceptual split: Stripe owns protocol/payments; Shopify owns merchant discoverability and checkout control."
@@ -595,12 +1465,12 @@
         "agentic_commerce": "high",
         "notes": "Three analysis pieces: network-token agent wallet + Chase bilateral, Plaid agent detection/gatekeeping, Imprint co-brand + MCP as merchant response."
       },
-      "summary": "Analysis trio on agentic commerce rails and power: OpenAI ChatGPT Wallet ships network-token agent payments with biometric per-purchase approval and a bespoke Chase enrollment path; Plaid launches Agent Detection for banks while positioning as the authorized agent path to bank data (read\u2192write); Imprint raises at ~$1.9B and ships an MCP server so brand co-brand cards/rewards stay visible to shopping agents.",
+      "summary": "Analysis trio on agentic commerce rails and power: OpenAI ChatGPT Wallet ships network-token agent payments with biometric per-purchase approval and a bespoke Chase enrollment path; Plaid launches Agent Detection for banks while positioning as the authorized agent path to bank data (read→write); Imprint raises at ~$1.9B and ships an MCP server so brand co-brand cards/rewards stay visible to shopping agents.",
       "signals": [
         "Agent checkout is shifting from single-use virtual cards toward network tokens (ChatGPT Wallet).",
-        "OpenAI is not taking a wallet commission in initial rollout \u2014 courting networks/issuers after Instant Checkout.",
+        "OpenAI is not taking a wallet commission in initial rollout — courting networks/issuers after Instant Checkout.",
         "Chase appears in ChatGPT Wallet via bespoke in-app enrollment despite blocking third-party agent spend and resisting Visa Intelligent Commerce.",
-        "Amex ACE / Agent Purchase Protection is the only published authorized-but-wrong agent purchase framework; ChatGPT Wallet is Amex\u2019s first ACE integration.",
+        "Amex ACE / Agent Purchase Protection is the only published authorized-but-wrong agent purchase framework; ChatGPT Wallet is Amex’s first ACE integration.",
         "Plaid Agent Detection strengthens its moat as authorized bank-data path while selling banks tools to block scrapers.",
         "Merchants may fight agent disintermediation via co-brand wallets + MCP (Imprint), not mobile apps."
       ],
@@ -656,7 +1526,7 @@
           "relevance": "high",
           "summary": [
             "Plaid launches Agent Detection: device/behavior/automation/network signals to ID human vs AI agent and which AI provider.",
-            "Trained across hundreds of institutions; complements Plaid\u2019s history with scraping and AI agent bank connectivity (Claude, ChatGPT, Muse, Perplexity).",
+            "Trained across hundreds of institutions; complements Plaid’s history with scraping and AI agent bank connectivity (Claude, ChatGPT, Muse, Perplexity).",
             "Vision: consumer-permissioned approve-specific-actions path for agent write access; sell banks detection + outsourced governed agent access."
           ],
           "signals": [
@@ -666,7 +1536,7 @@
         },
         {
           "id": "imprint-cobrand-mcp-agentic-2026-11-16",
-          "title": "Are Co-Brand Cards a Solution to Merchants\u2019 Agentic Commerce Anxieties?",
+          "title": "Are Co-Brand Cards a Solution to Merchants’ Agentic Commerce Anxieties?",
           "date": "2026-11-16",
           "topics": [
             "agentic-commerce",
@@ -686,7 +1556,7 @@
           "summary": [
             "Imprint raises $130M at ~$1.9B valuation; 2M+ members; brand partners representing $500B+ U.S. consumer spend; new programs with Albertsons, Fanatics, Kroger, Shell.",
             "Released MCP server for AI agents: rewards, virtual cards, transaction history, member review/authorize of agent-initiated purchases.",
-            "Thesis: agents route around apps/websites but not the payment credential \u2014 co-brand + rewards + MCP keep brands in the agent transaction."
+            "Thesis: agents route around apps/websites but not the payment credential — co-brand + rewards + MCP keep brands in the agent transaction."
           ],
           "signals": [
             "Co-brand / loyalty credentials are a merchant hedge against agent disintermediation.",
@@ -694,12 +1564,13 @@
             "Deposit-secured Imprint Access widens co-brand funnel beyond traditional credit approval."
           ]
         }
-      ]
+      ],
+      "surface": "offsite_personal_agent"
     },
     {
       "id": "crc-fintech-weekend-reads-2026-11-14",
       "path": "sources/11.14.26.md",
-      "title": "CRC Fintech and Banking Weekend Reads \u2013 November 14, 2026",
+      "title": "CRC Fintech and Banking Weekend Reads – November 14, 2026",
       "date": "2026-11-14",
       "source_type": "email_digest",
       "topics": [
@@ -726,7 +1597,7 @@
         "agentic_commerce": "high",
         "notes": "Lead section is AI & Agentic commerce; remaining sections are broader fintech/banking."
       },
-      "summary": "Cleveland Research weekend digest (Nov 14, 2026) covering payments/fintech. Highest-signal section for this tracker is AI & Agentic commerce: Visa shopping-agent benchmarks, Mastercard Agent Pay partnerships, Affirm\u2019s view on AI-driven BNPL mix, Square/Block agentic seller tools, plus adjacent AI finance launches.",
+      "summary": "Cleveland Research weekend digest (Nov 14, 2026) covering payments/fintech. Highest-signal section for this tracker is AI & Agentic commerce: Visa shopping-agent benchmarks, Mastercard Agent Pay partnerships, Affirm’s view on AI-driven BNPL mix, Square/Block agentic seller tools, plus adjacent AI finance launches.",
       "signals": [
         "Networks are productizing agent checkout (Mastercard Agent Pay; Visa Agentic Commerce Benchmark).",
         "Model reliability for shopping agents is still weak on average (~43% fail Visa tests).",
@@ -755,7 +1626,7 @@
           ],
           "signals": [
             "Agent shopping quality varies widely by model.",
-            "Failed agent runs often still complete purchases \u2014 a merchant/risk concern."
+            "Failed agent runs often still complete purchases — a merchant/risk concern."
           ]
         },
         {
@@ -972,13 +1843,13 @@
         "agentic_commerce": "high",
         "notes": "Primary product launch coverage for ChatGPT Wallet; complements prior analysis note with merchant-checkout strategy, playbook, bot auth, PSP/fraud partners."
       },
-      "summary": "OpenAI launched ChatGPT Wallet Nov 13 with Amex, Chase, Mastercard, and Visa for limited U.S. ChatGPT Pro users. Dots pay through merchants\u2019 existing checkouts (not Instant Checkout inside ChatGPT) after biometric per-purchase approval and network tokenization. Includes Commerce Partner Playbook, Web Bot Auth / WebMCP guidance, PSP partners (Adyen, Checkout.com, Stripe) and fraud vendors (Forter, Riskified, Sardine, Signifyd). Notes Amazon blocking Muse; Visa Intelligent Commerce Connect and Mastercard Agent Connect; Visa/BILL/Billtrust B2B invoice-agent pilot.",
+      "summary": "OpenAI launched ChatGPT Wallet Nov 13 with Amex, Chase, Mastercard, and Visa for limited U.S. ChatGPT Pro users. Dots pay through merchants’ existing checkouts (not Instant Checkout inside ChatGPT) after biometric per-purchase approval and network tokenization. Includes Commerce Partner Playbook, Web Bot Auth / WebMCP guidance, PSP partners (Adyen, Checkout.com, Stripe) and fraud vendors (Forter, Riskified, Sardine, Signifyd). Notes Amazon blocking Muse; Visa Intelligent Commerce Connect and Mastercard Agent Connect; Visa/BILL/Billtrust B2B invoice-agent pilot.",
       "signals": [
-        "Strategy shift: Instant Checkout (Sep 2025) \u2192 merchant-app/checkout (Mar) \u2192 Wallet fits existing merchant systems.",
+        "Strategy shift: Instant Checkout (Sep 2025) → merchant-app/checkout (Mar) → Wallet fits existing merchant systems.",
         "Checkout stays with retailer; pricing/fulfillment/returns/customer service remain merchant-controlled.",
         "Still human-in-the-loop per purchase; full delegation (limits by spend/category/time) is future with enhanced safeguards.",
-        "Merchant readiness blockers: CDN/firewall bot blocks, fraud false positives \u2014 Web Bot Auth and fraud-vendor partnerships are the mitigation path.",
-        "Amazon blocked Muse \u2014 major retailers may refuse agent shopping even when protocols exist.",
+        "Merchant readiness blockers: CDN/firewall bot blocks, fraud false positives — Web Bot Auth and fraud-vendor partnerships are the mitigation path.",
+        "Amazon blocked Muse — major retailers may refuse agent shopping even when protocols exist.",
         "Networks shipping parallel rails: Visa Intelligent Commerce Connect; Mastercard Agent Connect; B2B agent invoice pay (Visa/BILL/Billtrust)."
       ],
       "items": [
@@ -1068,15 +1939,16 @@
           ],
           "signals": [
             "Agentic payments expanding into B2B AP, not only consumer shopping.",
-            "Network \u2018Connect\u2019 products compete to be the merchant/agent integration hub."
+            "Network ‘Connect’ products compete to be the merchant/agent integration hub."
           ]
         }
-      ]
+      ],
+      "surface": "offsite_personal_agent"
     },
     {
       "id": "exec-summary-agentic-commerce-2026-11-10",
       "path": "sources/11.10.26 udpate - Executive Summary.md",
-      "title": "Agentic Commerce Executive Summary \u2013 November 10, 2026 Update",
+      "title": "Agentic Commerce Executive Summary – November 10, 2026 Update",
       "date": "2026-11-10",
       "source_type": "note",
       "topics": [
@@ -1117,7 +1989,7 @@
         "Industry converging on trusted permissioned agents with networks/wallets/PSPs as trust layer.",
         "Intent verification is becoming the new authentication (Visa/Mastercard/Amex/PayPal).",
         "Mastercard opposes long-term intermediary VCNs; Stripe-like VCN model wins short-term deployability.",
-        "Prediction: VCN-style approaches 2026\u20132028; network tokenization dominates ~2028\u20132032 as fraud/liability force standards.",
+        "Prediction: VCN-style approaches 2026–2028; network tokenization dominates ~2028–2032 as fraud/liability force standards.",
         "Merchant discoverability may matter more than checkout; Shopify AI-referred conversion +64%."
       ],
       "items": [
@@ -1191,8 +2063,8 @@
           ],
           "relevance": "high",
           "summary": [
-            "Stripe-like model: customer card \u2192 Stripe one-time VCN \u2192 merchant; fast merchant coverage, weak agent metadata.",
-            "Network model: card \u2192 network token + agent/intent metadata \u2192 merchant; better fraud/disputes, needs ecosystem upgrades.",
+            "Stripe-like model: customer card → Stripe one-time VCN → merchant; fast merchant coverage, weak agent metadata.",
+            "Network model: card → network token + agent/intent metadata → merchant; better fraud/disputes, needs ecosystem upgrades.",
             "Forecast: VCN dominates near term; network tokens win for scale/risk later."
           ],
           "signals": [
@@ -1270,7 +2142,7 @@
         "agentic_commerce": "high",
         "notes": "Retail strategy report with Adobe/Salesforce metrics, Walmart Agent Profiles/Gateway (MCP), Amazon block contrast, Google UCP retailer adoption, DC360/Bizrate shopper survey."
       },
-      "summary": "Nov 2026 Digital Commerce 360 spotlight on how agentic AI is reshaping ecommerce sites. AI referral traffic growth slowed from 2025 hyper-growth but conversion quality rose: Adobe Sep 2026 AI-referred visits converted 90% more often than non-AI (best gap since tracking); AI traffic also showed ~53\u201360% revenue/conversion advantages in mid-2026. Salesforce: AI/agents assisted 17% of US Cyber Week 2025 orders (~$13.5B). Retailer split: Amazon blocks third-party agents; Walmart launches Agent Profiles + Agent Gateway (MCP) with spend limits/controls. Newegg, Gap, Walmart, Wayfair, Macy's et al. on Google UCP. Gap also uses Alta Daily + Daydream for fashion discovery. Oct 2026 survey (n=1,096): 61% used AI to research products past month; 32% bought via AI-supplied link; shoppers value recs/deals more than AI checkout; top concern privacy (51%). Muse cited at 10M users / ~25% DAU.",
+      "summary": "Nov 2026 Digital Commerce 360 spotlight on how agentic AI is reshaping ecommerce sites. AI referral traffic growth slowed from 2025 hyper-growth but conversion quality rose: Adobe Sep 2026 AI-referred visits converted 90% more often than non-AI (best gap since tracking); AI traffic also showed ~53–60% revenue/conversion advantages in mid-2026. Salesforce: AI/agents assisted 17% of US Cyber Week 2025 orders (~$13.5B). Retailer split: Amazon blocks third-party agents; Walmart launches Agent Profiles + Agent Gateway (MCP) with spend limits/controls. Newegg, Gap, Walmart, Wayfair, Macy's et al. on Google UCP. Gap also uses Alta Daily + Daydream for fashion discovery. Oct 2026 survey (n=1,096): 61% used AI to research products past month; 32% bought via AI-supplied link; shoppers value recs/deals more than AI checkout; top concern privacy (51%). Muse cited at 10M users / ~25% DAU.",
       "signals": [
         "AI referral volume growth cooling; conversion/revenue quality of AI-referred traffic rising.",
         "Walmart open-to-agents vs Amazon closed is the clearest big-retail strategy split.",
@@ -1406,7 +2278,7 @@
           "relevance": "medium",
           "summary": [
             "Report cites Muse at 10M users with ~25% daily use by mid-October.",
-            "Conclusion: watch January for how often agents initiate returns \u2014 purchase is only one journey milestone."
+            "Conclusion: watch January for how often agents initiate returns — purchase is only one journey milestone."
           ],
           "signals": [
             "Returns/post-purchase may be the next agentic commerce proof point after checkout."
@@ -1414,6 +2286,97 @@
         }
       ],
       "notes_storage": "PDF original not committed; markdown digest only"
+    },
+    {
+      "id": "adyen-agentic-feed-cart-payments-2026-12-01",
+      "path": "sources/2026-12-01-adyen-agentic-feed-cart-payments.md",
+      "title": "Adyen Agentic: Feed, Cart, Payments — protocol-agnostic merchant infrastructure",
+      "date": "2026-06-16",
+      "source_type": "note",
+      "surface": "offsite_personal_agent",
+      "topics": [
+        "agentic-commerce",
+        "payments",
+        "discovery",
+        "protocols",
+        "merchants",
+        "orchestration"
+      ],
+      "entities": [
+        "Adyen",
+        "Klarna",
+        "OpenAI",
+        "Google",
+        "Visa",
+        "Mastercard",
+        "Meta",
+        "Gr4vy"
+      ],
+      "relevance": {
+        "agentic_commerce": "high",
+        "notes": "Full Adyen Agentic stack spans Type B Layers 1–2 (Feed+Cart+Payments). OPH is only Payments. Competes/overlaps with orchestration thesis for Gr4vy; broader than pay-only."
+      },
+      "summary": "Adyen Agentic (announced Jun 16, 2026): one merchant integration for multiple AI shopping platforms. Three components — Agentic Feed (catalog, real-time price/availability), Agentic Cart (cart/tax/fulfillment/OMS/existing checkout), Agentic Payments (token portability, auth, fraud, MoR, agent-initiated pay; Klarna OPH live Nov 20). Protocol-agnostic posture across ACP, UCP, AP2, Klarna OPH, Visa Agentic Ready, Mastercard (mix of support levels — only OPH confirmed production payment-method example). Limited US enterprise availability at launch; Meta AI checkout compatibility. Strategy: infrastructure behind agents, not the agent; long-term bet = universal layer across emerging standards.",
+      "signals": [
+        "Adyen Agentic spans catalog (L1) + cart/backend (bridge) + pay (L2) — much wider than Klarna OPH alone.",
+        "Single integration thesis competes with ‘orchestrator + many protocols’ and with ChatGPT/Klarna APP syndication paths.",
+        "Agentic Feed claims real-time inventory/availability — overlaps Pipe17 truth problem if Adyen feed is source of truth vs WMS.",
+        "Production maturity uneven: OPH live; ACP/UCP/AP2 rows may be endorsement not full prod.",
+        "Gr4vy implication: Adyen is packaging Feed+Cart+Pay; pure pay orchestrators cover less of Type B unless they expand or partner."
+      ],
+      "items": [
+        {
+          "id": "adyen-agentic-three-components",
+          "title": "Agentic Feed, Cart, Payments",
+          "date": "2026-06-16",
+          "topics": [
+            "agentic-commerce",
+            "discovery",
+            "payments"
+          ],
+          "entities": [
+            "Adyen"
+          ],
+          "relevance": "high",
+          "surface": "offsite_personal_agent",
+          "summary": [
+            "Feed: descriptions, real-time pricing, inventory/availability to AI agents.",
+            "Cart: connect agents to merchant cart, tax, fulfillment, OMS, existing checkout.",
+            "Payments: tokens, auth, fraud, MoR, agent-initiated transactions."
+          ],
+          "signals": [
+            "Maps to Type B L1 + cart bridge + L2 in one vendor suite."
+          ]
+        },
+        {
+          "id": "adyen-protocol-agnostic-matrix",
+          "title": "Adyen protocol matrix (ACP/UCP/AP2/OPH/Visa/MC)",
+          "date": "2026-06-16",
+          "topics": [
+            "protocols",
+            "payments"
+          ],
+          "entities": [
+            "Adyen",
+            "OpenAI",
+            "Google",
+            "Klarna",
+            "Visa",
+            "Mastercard"
+          ],
+          "relevance": "high",
+          "surface": "offsite_personal_agent",
+          "summary": [
+            "Claims involvement across OpenAI ACP, Google UCP, Google AP2, Klarna OPH, Visa Agentic Ready, Mastercard partnership.",
+            "Support levels differ: endorsement vs production — Klarna OPH is the clear live payment example (Nov 20 2026).",
+            "Limited US enterprise GA at Jun 2026 announce; Meta AI checkout compatibility."
+          ],
+          "signals": [
+            "Google AP2 enters corpus as agent payment-standards collaboration (maturity TBD).",
+            "Watch which matrix rows become production vs press."
+          ]
+        }
+      ]
     },
     {
       "id": "mckinsey-agentic-ai-safety-security-playbook-2025-10-16",
@@ -1442,12 +2405,12 @@
         "agentic_commerce": "medium",
         "notes": "Enterprise agentic security/governance playbook, not consumer checkout. Useful for multi-agent risk taxonomy, IAM-for-agents, and inter-agent protocol names (MCP, A2A, etc.)."
       },
-      "summary": "McKinsey (Oct 16, 2025) playbook for CIOs/CROs/CISOs on securing agentic AI. Agents framed as \u2018digital insiders\u2019 that drive transactions, not just interactions; 80% of orgs report risky agent behaviors. Novel risks: chained vulnerabilities, cross-agent task escalation, synthetic-identity risk, untraceable data leakage, data corruption propagation. Guidance spans pre-deployment policy/risk taxonomy/governance (GDPR Art.22, ECOA, EU AI Act, ISO/NIST/SOC2 gaps), portfolio oversight before launch, and deployment controls: secure agent-to-agent protocols (Anthropic MCP, Cisco Agent Connect Protocol, Google Agent2Agent, IBM Agent Communication Protocol\u2014immature), IAM for agents + guardrails, full traceability, contingency/sandbox/kill switches. Trust must be foundation; trajectory toward embodied agents raises stakes further.",
+      "summary": "McKinsey (Oct 16, 2025) playbook for CIOs/CROs/CISOs on securing agentic AI. Agents framed as ‘digital insiders’ that drive transactions, not just interactions; 80% of orgs report risky agent behaviors. Novel risks: chained vulnerabilities, cross-agent task escalation, synthetic-identity risk, untraceable data leakage, data corruption propagation. Guidance spans pre-deployment policy/risk taxonomy/governance (GDPR Art.22, ECOA, EU AI Act, ISO/NIST/SOC2 gaps), portfolio oversight before launch, and deployment controls: secure agent-to-agent protocols (Anthropic MCP, Cisco Agent Connect Protocol, Google Agent2Agent, IBM Agent Communication Protocol—immature), IAM for agents + guardrails, full traceability, contingency/sandbox/kill switches. Trust must be foundation; trajectory toward embodied agents raises stakes further.",
       "signals": [
         "Shift from interaction-enabling systems to transaction-driving agents amplifies CIA risks.",
         "Five named multi-agent risk patterns useful for fraud/payments agent design reviews.",
-        "Enterprise frameworks (ISO/NIST/SOC2) do not yet fully cover autonomous agents \u2014 risk taxonomy must be updated.",
-        "Inter-agent protocols listed as immature: MCP, Cisco Agent Connect Protocol, Google A2A, IBM ACP \u2014 implement safeguards now, upgrade later.",
+        "Enterprise frameworks (ISO/NIST/SOC2) do not yet fully cover autonomous agents — risk taxonomy must be updated.",
+        "Inter-agent protocols listed as immature: MCP, Cisco Agent Connect Protocol, Google A2A, IBM ACP — implement safeguards now, upgrade later.",
         "IAM must cover agents as principals; logging must capture prompts, decisions, intermediate reasoning for audit.",
         "80% of orgs already seeing risky agent behaviors (data exposure, unauthorized access)."
       ],
@@ -1466,7 +2429,7 @@
           ],
           "relevance": "medium",
           "summary": [
-            "Chained vulnerabilities: one agent\u2019s error cascades (e.g. credit misclassification \u2192 bad loan).",
+            "Chained vulnerabilities: one agent’s error cascades (e.g. credit misclassification → bad loan).",
             "Cross-agent task escalation: compromised agent abuses trust to gain privileges.",
             "Synthetic-identity risk: forged agent identities bypass trust.",
             "Untraceable data leakage: unaudited agent-to-agent data exchange.",
@@ -1500,7 +2463,7 @@
           ],
           "signals": [
             "Expands corpus protocol map beyond ACP/UCP/PAP/VIC to enterprise A2A stack.",
-            "Cisco \u2018Agent Connect Protocol\u2019 is distinct from Mastercard Agent Connect in commerce corpus."
+            "Cisco ‘Agent Connect Protocol’ is distinct from Mastercard Agent Connect in commerce corpus."
           ]
         },
         {
@@ -1525,10 +2488,11 @@
             "Central AI portfolio oversight to stop shadow pilots; upskill security on AI threat modeling."
           ],
           "signals": [
-            "Enterprise \u2018agent portfolio + logging\u2019 as control against untraceable leakage."
+            "Enterprise ‘agent portfolio + logging’ as control against untraceable leakage."
           ]
         }
-      ]
+      ],
+      "surface": "enterprise_ops"
     }
   ]
 }

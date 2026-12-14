@@ -7,17 +7,32 @@ alwaysApply: true
 
 This repo is a personal knowledge base for **agentic commerce** news and analysis. Cursor chat is the only UI. Prefer corpus evidence over inventing news.
 
+## Critical distinction (always apply)
+
+Do **not** conflate agent surfaces. Canonical brief: `briefs/agent-surface-taxonomy.md`.
+
+| Type | Meaning | Example |
+|------|---------|---------|
+| **A — Merchant on-site assistant** | Shopper already on merchant site; chats with **store’s** AI; conversational commerce | AWS Bedrock **AgentCore** checkout in site chat |
+| **B — Off-site personal/platform agent** | Shopper in ChatGPT/Muse/etc.; agent acts across merchants | ChatGPT Wallet, Muse, Walmart gateway for third-party agents |
+| **C — Enterprise ops agents** | Internal automation (risk/governance) | McKinsey agentic security pieces |
+
+On ingest: note `surface` in summary/signals when clear (or mark mixed).  
+On query: say which type a product belongs to. **AgentCore ≠ readiness for Type B traffic.**
+
 ## Paths
 
 - Sources: `sources/`
 - Index: `index/corpus.json`
 - Rolling brief: `briefs/latest.md`
+- Surface taxonomy: `briefs/agent-surface-taxonomy.md`
 
 ## Ingest (paste / “add this” / “index this”)
 
 1. Save content under `sources/YYYY-MM-DD-short-slug.md` with YAML frontmatter:
    - `id`, `title`, `date` (ISO), `added_at` (ISO datetime), `source_type` (`email_digest` | `article` | `note` | `url_paste`)
    - `topics` (include `agentic-commerce` when relevant)
+   - `surface` when clear: `merchant_onsite_assistant` | `offsite_personal_agent` | `enterprise_ops` | `mixed`
    - `entities` (companies, products, people)
    - `url` when known
 2. Clean obvious email chrome (security banners, signatures) but keep article substance and bullet facts.
