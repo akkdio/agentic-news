@@ -1,6 +1,161 @@
 {
-  "updated_at": "2026-12-14T13:26:00-05:00",
+  "updated_at": "2026-12-16T20:37:00-05:00",
   "entries": [
+    {
+      "id": "pizzanet-agentic-shopping-lessons-2026-12-16",
+      "path": "sources/2026-12-16-pizzanet-agentic-shopping-lessons.md",
+      "title": "PizzaNet lessons for agentic shopping — expose the backend, HITL, build the gaps",
+      "date": "2026-12-16",
+      "source_type": "article",
+      "surface": "mixed",
+      "topics": [
+        "agentic-commerce",
+        "history",
+        "trust",
+        "apis",
+        "merchants"
+      ],
+      "entities": [
+        "Pizza Hut",
+        "PizzaNet",
+        "SCO",
+        "Mosaic",
+        "Michael Swaine",
+        "Dr. Dobb’s Journal",
+        "NetMarket"
+      ],
+      "relevance": {
+        "agentic_commerce": "medium",
+        "notes": "Historical analogy: 1994 PizzaNet = expose POS backend + HITL phone confirm, no online pay. Maps to agentic: approve-before-pay, API/MCP access to backends, still early adoption (<15% trust independent buy)."
+      },
+      "summary": "Essay mapping Pizza Hut's 1994 PizzaNet (Santa Cruz web order → Wichita → local store ticket; no payments; voice confirm for first orders) to agentic commerce. Real story: attach Mosaic UI to existing SCO Open Server POS used in 1000+ stores — backend already existed. Failed to scale then due to low internet access and no online pay / behavior change lag. Got right: human-in-the-loop confirm and direct customer-to-backend connection (API/MCP foreshadow). Today still PizzaNet era: <15% trust agents to buy independently; ~half use AI to browse; orgs want data/backends exposed. Builder lessons: expose backend, pick innovator test market, build what's missing for ship-today, check critical-mass readiness.",
+      "signals": [
+        "Agentic commerce ≈ PizzaNet: front-end on existing backends + HITL before irreversible action (pay/pizza).",
+        "Hard part often UI/access to systems already running — not inventing the order stack.",
+        "Payments + mass behavior change lag demos (Klebe 3-5x).",
+        "Nov 2026 survey cite: <15% trust independent agent buy; ~50% use AI to research/browse.",
+        "'Give me the data'/backend exposure as strategic choice for fintechs and merchants."
+      ]
+    },
+    {
+      "id": "emarketer-agentic-shopping-2026-report-card-2026-12-16",
+      "path": "sources/2026-12-16-emarketer-agentic-shopping-2026-report-card.md",
+      "title": "EMARKETER: Agentic shopping 2026 report card — traffic surge, trust lag, data readiness for 2027",
+      "date": "2026-12-16",
+      "source_type": "article",
+      "surface": "mixed",
+      "topics": [
+        "agentic-commerce",
+        "discovery",
+        "trust",
+        "data",
+        "merchants"
+      ],
+      "entities": [
+        "Human Security",
+        "IAB",
+        "Salesforce",
+        "Razorfish",
+        "Sisi Zhang",
+        "Google",
+        "Gemini",
+        "Walmart",
+        "Amazon",
+        "Rufus",
+        "ChatGPT",
+        "Muse",
+        "Rainbow Shops",
+        "Synchrony",
+        "Publicis Commerce",
+        "EMARKETER",
+        "Sky Canaves",
+        "Suzy Davidkhanian",
+        "David Cost"
+      ],
+      "relevance": {
+        "agentic_commerce": "high",
+        "notes": "Cyber Week agentic traffic 150x YoY (Human Security) vs 5.7% prefer personal agents; 8% authorized agent to buy; 10% finish on AI platform vs 69% on retailer site. Native AI 54.1% of AI ecommerce sales. 2027 = data readiness."
+      },
+      "summary": "Holiday wrap: agentic Cyber Week traffic expected 150-fold YoY (Human Security) but only 5.7% of US mobile app buyers prefer personal AI agents for shopping. Trust lag: ~75% oppose giving card details to an agent; 8% authorized agent purchases (Salesforce). Overlooked story is data: Gemini rewarded machine-readable catalogs; Walmart Agent Gateway limits customer data agents see. Most AI-assisted sales close on retailer turf — native AI 54.1% of US AI ecommerce by end-2026; 10% finish on AI platform vs 69% on retailer site/app. Debit/low-income shoppers won't delegate cards; Synchrony: control/approval > savings. 2027 checklist: parseable product data, native AI first then platforms, agent rules before volume, track agent traffic/conversions.",
+      "signals": [
+        "Agent traffic exploding; shopper willingness to delegate pay still tiny (8% authorized).",
+        "Type A retailer-native AI still leads AI-driven sales vs Type B platforms through 2030 forecast.",
+        "Only 10% finish purchase on AI platform — validates merchant-checkout / Wallet-to-site path.",
+        "Competitive edge = data plumbing (catalogs, gateways), not the model.",
+        "2027 readiness: parseable product data + agent rules + measurement before volume."
+      ]
+    },
+    {
+      "id": "google-gemini-price-monitor-ucp-checkout-calls-2026-12-15",
+      "path": "sources/2026-12-15-google-gemini-price-monitor-ucp-checkout-calls.md",
+      "title": "Google Gemini: agentic price monitoring, UCP checkout with Google Pay, merchant phone calls",
+      "date": "2026-12-15",
+      "source_type": "article",
+      "surface": "offsite_personal_agent",
+      "topics": [
+        "agentic-commerce",
+        "discovery",
+        "payments",
+        "protocols",
+        "google"
+      ],
+      "entities": [
+        "Google",
+        "Gemini",
+        "Universal Commerce Protocol",
+        "Google Pay",
+        "Google Wallet",
+        "YouTube",
+        "Josh Woodward",
+        "Brian Warmoth"
+      ],
+      "relevance": {
+        "agentic_commerce": "high",
+        "notes": "Type B Gemini: price-monitor then Google Pay checkout (UCP on eligible products); calls merchants; Agent tab. UCP also for YouTube Ads checkout. Rollout US/CA/AU/KR."
+      },
+      "summary": "Google Gemini update (Josh Woodward): agentic price monitoring with secure Google Pay checkout when a promo hits; eligible products soon use UCP for faster/reliable checkout; card rewards retained and receipts in Wallet. Gemini can call businesses under user direction (quotes, availability, appointments) and summarize in chat. New Agent tab for ongoing threads with cues into Gmail/Calendar/Shopping. Follows UCP checkout in YouTube Ads. Rolling out US, Canada, Australia, South Korea (multi-platform); other countries 2027.",
+      "signals": [
+        "UCP moves from merchant syndication into live Gemini agent checkout with Google Pay.",
+        "Delegated buy: monitor price → purchase when threshold hit — agentic payments with a condition.",
+        "Google mirrors Wallet/rewards + receipt tracking messaging like ChatGPT Wallet.",
+        "Voice: agent calls merchants for local/service commerce.",
+        "YouTube Ads + UCP checkout ties ads discovery to same commerce protocol."
+      ]
+    },
+    {
+      "id": "payman-sardine-agentic-b2b-fraud-case-2026-12-15",
+      "path": "sources/2026-12-15-payman-sardine-agentic-b2b-fraud-case.md",
+      "title": "Payman agentic B2B fraud case — KYC bypass, open banking, AI voice; turns to Sardine",
+      "date": "2026-12-15",
+      "source_type": "article",
+      "surface": "enterprise_ops",
+      "topics": [
+        "agentic-commerce",
+        "fraud",
+        "payments",
+        "b2b",
+        "open-banking"
+      ],
+      "entities": [
+        "Payman",
+        "Sardine",
+        "Akash Desai",
+        "Novo",
+        "Tyllen Bicakcic"
+      ],
+      "relevance": {
+        "agentic_commerce": "high",
+        "notes": "Concrete B2B agentic payment fraud: compromised KYC, open-banking account swap, load-then-spend, AI voice social engineering. Pre-approved payees insufficient alone. Payman embedding Sardine for agent-run fraud checks."
+      },
+      "summary": "Sardine-orbit write-up of a Payman (AI B2B payment ops, pre-approved payees for agents) fraud attempt: attacker passed KYC with compromised credentials, linked a different bank via open banking, funded $500 then immediately tried $100/$200 spends (PSP missed anomaly), then loaded $100k ceiling and tried immediate spend to a Pristina (Kosovo) bank. Payman called; fraudster used AI voice modifier; transaction refused. Payman hired Akash Desai, who routed them to Sardine; integrating Sardine so agents run fraud checks on every B2B payment instead of manual approval vulnerable to social engineering.",
+      "signals": [
+        "Agentic B2B fraud is already live — not just a retail checkout problem.",
+        "Attack chain: compromised KYC + open banking account swap + immediate post-fund spend + AI voice deepfake.",
+        "Pre-approved payees do not stop compromised identity or funding-source swap.",
+        "Manual human approval fails under AI voice social engineering; push to AI fraud in the agent loop (Sardine).",
+        "Complements KYA (identity for retail checkout) with behavioral/fraud stack for agent-initiated B2B payouts."
+      ]
+    },
     {
       "id": "cross-river-skyfire-kya-black-friday-pilot-2026-12-10",
       "path": "sources/2026-12-10-cross-river-skyfire-kya-black-friday-pilot.md",

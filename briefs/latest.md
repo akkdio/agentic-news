@@ -1,8 +1,12 @@
 # State of Agentic Commerce
 
-**Brief updated:** 2026-12-14  
-**Corpus coverage through:** 2026-12-14  
+**Brief updated:** 2026-12-16  
+**Corpus coverage through:** 2026-12-16  
 **Sources:**  
+- [`sources/2026-12-16-pizzanet-agentic-shopping-lessons.md`](../sources/2026-12-16-pizzanet-agentic-shopping-lessons.md)  
+- [`sources/2026-12-16-emarketer-agentic-shopping-2026-report-card.md`](../sources/2026-12-16-emarketer-agentic-shopping-2026-report-card.md)  
+- [`sources/2026-12-15-google-gemini-price-monitor-ucp-checkout-calls.md`](../sources/2026-12-15-google-gemini-price-monitor-ucp-checkout-calls.md)  
+- [`sources/2026-12-15-payman-sardine-agentic-b2b-fraud-case.md`](../sources/2026-12-15-payman-sardine-agentic-b2b-fraud-case.md)  
 - [`sources/2026-12-10-cross-river-skyfire-kya-black-friday-pilot.md`](../sources/2026-12-10-cross-river-skyfire-kya-black-friday-pilot.md)  
 - [`sources/2026-12-08-agentic-shopping-vs-agentic-payments-bf.md`](../sources/2026-12-08-agentic-shopping-vs-agentic-payments-bf.md)  
 - [`sources/2026-12-06-crc-ai-agentic-commerce-digest.md`](../sources/2026-12-06-crc-ai-agentic-commerce-digest.md)  
@@ -30,6 +34,8 @@
 
 ### Adoption & monetization (newest)
 
+- **2026 report card (EMARKETER):** Cyber Week agentic traffic **~150× YoY** (Human Security) vs **5.7%** prefer personal agents; **8%** authorized agent to buy; **~75%** won’t give card to agent. **10%** finish on AI platform vs **69%** on retailer site; **native AI 54.1%** of AI ecommerce (Type A still leads). 2027 = **data readiness** (parseable catalogs, agent rules, measurement). *(2026-12-16)*  
+- **PizzaNet analogy:** 1994 web pizza = expose existing POS + HITL phone confirm, no online pay — still “PizzaNet era” for agents (<15% trust independent buy). Lessons: expose backends (API/MCP), pick innovator test markets, build ship-today gaps. *(2026-12-16)*  
 - **BFCM hard GMV:** agent orders via **Stripe Link ~$20M** BF→CM vs Stripe ~**$40B** same window prior year — agent *payments* still tiny. Shopify/Stripe AI-channel **growth rates without denominators**. *(2026-12-08)*  
 - **Cross River × Skyfire (BF pilot):** **Know Your Agent** tokens → **100%** checkout success vs **45%** without; **5×** faster; identity travels to **issuer**. Vendor-reported controlled live-money pilot — still the clearest A/B that **agent identity fixes checkout failure**. *(2026-12-10)*  
 - **Shopping vs payments:** consumer value is problem→solution→search; human Buy often fine. Thompson: AI cart-fill + human click *is* agentic commerce even if it doesn’t “count.” Platforms (Muse) monetize via **checkout take rates** while blocking Muse→ads; AI capex may force in-agent ads later; Instinct prefers merchant take rate over ads. *(2026-12-08)*
@@ -48,11 +54,13 @@
 
 ### Discovery / marketing to agents
 
+- **Gemini (Dec 15):** price-monitor → **Google Pay** checkout (**UCP** on eligible products); Wallet receipts/rewards; agent **calls merchants**; Agent tab. US/CA/AU/KR rollout; UCP also for **YouTube Ads** checkout. *(2026-12-15)*  
 - McKinsey CMO playbook: **market to AI agents/LLMs** as a new audience; <10% of marketing orgs scaled AI workflows. *(2026-12-05)*  
 - Klarna Search & Compare + Canada One-Time Card — discovery/financing adjacency. *(CRC)*
 
 ### Fraud backdrop
 
+- **Payman (B2B agent pay ops):** live fraud attempt — compromised KYC, open-banking account swap, load→immediate spend ($100k), AI **voice** social engineering; refused after call. Embedding **Sardine** so agents run fraud checks vs manual approval. Pre-approved payees ≠ enough. *(2026-12-15)*  
 - Visa: AI-accelerated fraud (enumeration +35% YoY; third-party fraud up; scam $1.4B+ 1H26) while some detection offsets losses. *(CRC 2026-12-06)*
 
 ### Stack (prior, still core)
